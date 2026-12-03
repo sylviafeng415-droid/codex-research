@@ -1,0 +1,7 @@
+﻿policy,threshold_m,stops,students,fixed_stops,vehicles,distance_km,time_min,maximum_assumed_GE_walk_m,selection_status,audit_passed
+conservative,0,115,178,89,12,205.468,744.4666666666667,0,OPTIMAL,True
+conservative,805,115,178,89,12,205.468,744.4666666666667,0,OPTIMAL,True
+conservative,2000,111,178,89,11,209.631,734.3666666666667,1960,OPTIMAL,True
+ordered_blocks_assumption,0,115,178,64,12,205.468,744.4666666666667,0,OPTIMAL,True
+ordered_blocks_assumption,805,115,178,64,12,205.468,744.4666666666667,0,OPTIMAL,True
+ordered_blocks_assumption,2000,100,178,64,12,194.358,688.0833333333334,1969,OPTIMAL,True

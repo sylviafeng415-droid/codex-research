@@ -1,0 +1,18 @@
+{
+  "unique_layouts": 25,
+  "searches_audited": 125,
+  "reused_searches": 75,
+  "new_searches": 50,
+  "threshold_results": 33,
+  "vehicle_records": 1097,
+  "student_records": 4450,
+  "all_178_served": true,
+  "hard_10km_30min_3_pickups_passed": true,
+  "no_walking_distance_gate": true,
+  "fixed_source_clusters": true,
+  "source_clusters_historically_walk_accessible": true,
+  "heldout_threshold_frozen": true,
+  "chosen_threshold": 1,
+  "elapsed_s": 19.0125398329983,
+  "global_optimality_proven": false
+}

@@ -1,0 +1,15 @@
+{
+  "searches_audited": 285,
+  "unique_layouts_audited": 57,
+  "all_layout_routes_audited": 2560,
+  "rule_weight_results": 174,
+  "selected_profiles": 6,
+  "all_178_pupils_served": true,
+  "hard_10km_30min_3_pickups_passed": true,
+  "capacity_and_walk_passed": true,
+  "schools_counted_separately": true,
+  "heldout_rule_not_reselected": true,
+  "source_clusters_unchanged": true,
+  "shared_pool_minima_checked": true,
+  "global_optimality_proven": false
+}

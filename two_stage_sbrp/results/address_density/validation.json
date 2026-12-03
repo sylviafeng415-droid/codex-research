@@ -1,0 +1,12 @@
+{
+  "saved_solutions_checked": 492,
+  "additional_longer_search_solutions_checked": 12,
+  "fixed_schools": true,
+  "fixed_region": true,
+  "paired_coordinates_across_capacity_and_service": true,
+  "nested_generated_populations": true,
+  "all_ordinary_students": true,
+  "recomputed_student_schedules": true,
+  "original_baseline_is_separate": true,
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3"
+}

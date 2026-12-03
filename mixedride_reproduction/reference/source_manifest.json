@@ -1,0 +1,113 @@
+{
+  "paper_path": "/Users/sylvia/Desktop/Study/research/线路规划/LiandChow-schoolbusroutingFINAL.pdf",
+  "paper_sha256": "67f53328bf55142b449241691e21530a867c3e1ed4731a7679786f46997b8ee9",
+  "repository": "https://github.com/BUILTNYU/ShoolBusRouting_MixedRide",
+  "commit": "b1b704708664d02e8e5ae1983028272e2b9667a9",
+  "python": "3.11.15",
+  "files": [
+    {
+      "path": "upstream/Input/GE/Demand_list_GE.txt",
+      "bytes": 345,
+      "sha256": "4a4cbf751bc5076bb87498eada941b65d15d724b210f1c4e82253b8caed797f3"
+    },
+    {
+      "path": "upstream/Input/GE/PD_list_GE.txt",
+      "bytes": 576,
+      "sha256": "3bd30330a87e52b0078a9ecba1be315f779735e3b900ff7fecab47ce3ba238b0"
+    },
+    {
+      "path": "upstream/Input/GE/od_matrix_distance_GE.txt",
+      "bytes": 79916,
+      "sha256": "e1d71a37f4f7ab964375ad6d02a18b873054969b574243da7b2396598b7c2cef"
+    },
+    {
+      "path": "upstream/Input/GE/od_matrix_duration_GE.txt",
+      "bytes": 71459,
+      "sha256": "73a7ee4f21fa9ca9169fb65f45561516f4d05b9acd5f48f37ff89cfeec9c804e"
+    },
+    {
+      "path": "upstream/Input/Mixed/Demand_Re_Mixed.txt",
+      "bytes": 693,
+      "sha256": "08c2cf9198617b10b2da006016f660647ac442c653f946d01c78afcf0ec10c07"
+    },
+    {
+      "path": "upstream/Input/Mixed/Demand_WC_Mixed.txt",
+      "bytes": 693,
+      "sha256": "c4f6094e8dcaf075f5bf5f1b84e82f6e8e86b7560e295aca4527147b7b00bf13"
+    },
+    {
+      "path": "upstream/Input/Mixed/PD_list_Mixed.txt",
+      "bytes": 1272,
+      "sha256": "c991f613c2b06b49d8c708d3d759b9f434a471c4efa11640ee23540fd8e29a0a"
+    },
+    {
+      "path": "upstream/Input/Mixed/od_matrix_distance_Mixed_new.txt",
+      "bytes": 325388,
+      "sha256": "9817eea18cf8f873dc4793c87d0310615f95fbdb8cc52f9507d917512395a8d0"
+    },
+    {
+      "path": "upstream/Input/Mixed/od_matrix_duration_Mixed_new.txt",
+      "bytes": 284411,
+      "sha256": "e8aae31fde1d72a8285157fc0252e742bd59d90f79b700e108ce64d703500302"
+    },
+    {
+      "path": "upstream/Input/SE/od_matrix.txt",
+      "bytes": 99520,
+      "sha256": "0049a950566b6be644f40e59011a28057fa4b6767865150492934adcd91c4cc1"
+    },
+    {
+      "path": "upstream/Input/SE/od_matrix_duration.txt",
+      "bytes": 87530,
+      "sha256": "fbf5488c38c04b2f27daee9989c401c1b76ce75155ad234b66cf5653ed84dc91"
+    },
+    {
+      "path": "upstream/README.md",
+      "bytes": 210,
+      "sha256": "1c824b41cbb09ad46fbf3870ba6e04ef0096a097d87298d86918bf12e1700dfc"
+    },
+    {
+      "path": "upstream/RouteGeneration_Scripts/GE_RouteGeneration.py",
+      "bytes": 15544,
+      "sha256": "588ac77a24a46a94a7b8f51d46451cadf8a47bb7a248f6cd1bbc3b3d768de093"
+    },
+    {
+      "path": "upstream/RouteGeneration_Scripts/Mixed_RouteGeneration.py",
+      "bytes": 15948,
+      "sha256": "c2ad1209f290a40854ad0ef6bb67e6ab206c111b1af5f6c65736a2f9d81e62a6"
+    },
+    {
+      "path": "upstream/RouteGeneration_Scripts/SE_RouteGeneration.py",
+      "bytes": 20362,
+      "sha256": "858ea774a1232ca924c3a9935a7ec0ea7a5403dbad2b489e4017b7da586b32f6"
+    },
+    {
+      "path": "upstream/Synthesized_StudentAddress/StudentsFinal.csv",
+      "bytes": 24906,
+      "sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3"
+    },
+    {
+      "path": "upstream/Synthesized_StudentAddress/Students_GE.csv",
+      "bytes": 15895,
+      "sha256": "7768722ea616953030cf7e9ca967b54e3bc4295669cee5dbc63950f30b7c9dc6"
+    },
+    {
+      "path": "upstream/Synthesized_StudentAddress/Students_SE.csv",
+      "bytes": 9066,
+      "sha256": "5c10e8dffdad9472dad8fea07892fc9a825425acf6a81530210333fe18f76c12"
+    }
+  ],
+  "upstream_syntax_checks": [
+    {
+      "path": "upstream/RouteGeneration_Scripts/Mixed_RouteGeneration.py",
+      "result": "SyntaxError line 109: unmatched ')'"
+    },
+    {
+      "path": "upstream/RouteGeneration_Scripts/GE_RouteGeneration.py",
+      "result": "PASS"
+    },
+    {
+      "path": "upstream/RouteGeneration_Scripts/SE_RouteGeneration.py",
+      "result": "PASS"
+    }
+  ]
+}

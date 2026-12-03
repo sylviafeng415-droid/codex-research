@@ -1,0 +1,24 @@
+{
+  "unit_tests_passed": 5,
+  "unit_tests_failed": 0,
+  "saved_solutions_audited": 3,
+  "scope": "Independent algorithm process reconstruction with explicit assumptions",
+  "implementation": [
+    {
+      "file": "visualize_results.py",
+      "sha256": "bba6ee73f766908da4f59a17d330259101945c8ab628702c61c17f7803a7f1e1"
+    },
+    {
+      "file": "audit_saved.py",
+      "sha256": "18f1671c8f6a7f8b99baffb95e2127ea26f792a566a9ea55bdd6853f210519fc"
+    },
+    {
+      "file": "two_stage.py",
+      "sha256": "3c02009c5076c5ac47580bf489fab4e85baf2fbd1ce89dea551d244bcb5947cd"
+    },
+    {
+      "file": "test_two_stage.py",
+      "sha256": "b24e69dbdc533e63ac04403bfc937531e6d35bdf49a30eb31de1cc1d21aa2eb0"
+    }
+  ]
+}

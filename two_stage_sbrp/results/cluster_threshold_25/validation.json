@@ -1,0 +1,14 @@
+{
+  "raw_searches_audited": 125,
+  "unique_selected_layouts_audited": 25,
+  "threshold_results": 33,
+  "all_students_once": true,
+  "capacity_walk_and_fleet_checked": true,
+  "original_clusters_fixed": true,
+  "equivalent_layouts_equal": true,
+  "shared_pool_minima_checked": true,
+  "original_selected_threshold": 1,
+  "heldout_rule_not_reselected": true,
+  "costs_and_student_schedules_recomputed": true,
+  "global_optimality_proven": false
+}

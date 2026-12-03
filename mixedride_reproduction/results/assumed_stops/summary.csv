@@ -1,0 +1,5 @@
+﻿walk_limit_m,stops,students,assumed_mean_walk_m,assumed_max_walk_m,distance_km,time_min,vehicles,selection_status,audit_passed
+0,57,114,0.0,0,118.208,426.96666666666664,6,OPTIMAL,True
+200,57,114,0.0,0,118.208,426.96666666666664,6,OPTIMAL,True
+400,57,114,0.0,0,118.208,426.96666666666664,6,OPTIMAL,True
+805,57,114,0.0,0,118.208,426.96666666666664,6,OPTIMAL,True

@@ -1,0 +1,14 @@
+{
+  "saved_solutions_verified": 90,
+  "fixed_school_locations": true,
+  "nested_student_positions": true,
+  "paired_same_eligible_students": true,
+  "crossing_intervals": [
+    {
+      "lower_n": 30,
+      "upper_n": 35,
+      "lower_density": 3.3333333333333335,
+      "upper_density": 3.888888888888889
+    }
+  ]
+}

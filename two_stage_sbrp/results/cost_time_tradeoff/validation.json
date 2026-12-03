@@ -1,0 +1,23 @@
+{
+  "raw_search_solutions_audited": 84,
+  "per_layout_selected_plans_audited": 28,
+  "recommended_plans": 14,
+  "all_students_served_once": true,
+  "capacity_and_walking_checked": true,
+  "operator_cost_recomputed_from_coordinates": true,
+  "student_schedules_recomputed": true,
+  "shared_pool_minima_checked": true,
+  "weight_sweep_monotonic_within_candidate_pool": true,
+  "compatible_capacity_candidate_sharing_checked": true,
+  "accepted_operators": {
+    "reverse": 16110,
+    "intra": 7086,
+    "relocate": 18404,
+    "swap": 4672,
+    "split": 3246,
+    "merge": 2618,
+    "cross": 4974,
+    "repair": 8812
+  },
+  "objective": "f*K+c*D+beta*(ride+eta*walk), beta=None student-only"
+}

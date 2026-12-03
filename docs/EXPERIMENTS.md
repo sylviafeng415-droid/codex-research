@@ -1,0 +1,35 @@
+# 实验与结果索引
+
+每组均保存完整结果归档。目录中直接展示报告、图表与主要表格；逐次搜索及线路细节需先运行恢复脚本。原始计数含该实验目录中的所有结果文件。
+
+| 项目/实验 | 内容 | 原始文件数 | 可直接浏览的报告 |
+|---|---|---:|---|
+| two_stage_sbrp/address_density | 固定区域的仓库地址密度实验 | 2244 | [仓库地址实验报告](../two_stage_sbrp/results/address_density/仓库地址实验报告.md) |
+| two_stage_sbrp/all_general | 全部普通学生 | 25 | [普通学生运行说明](../two_stage_sbrp/results/all_general/普通学生运行说明.md) |
+| two_stage_sbrp/cluster_threshold_25 | 局部簇人数门槛扫描 | 387 | [聚类服务人数门槛实验报告](../two_stage_sbrp/results/cluster_threshold_25/聚类服务人数门槛实验报告.md) |
+| two_stage_sbrp/cluster_threshold_walking | 人数门槛下的走行统计 | 10 | [学生走行距离补充报告](../two_stage_sbrp/results/cluster_threshold_walking/学生走行距离补充报告.md) |
+| two_stage_sbrp/cost_density_25 | 25座成本与时间目标下的密度比较 | 1572 | [25座密度与站点方式对比报告](../two_stage_sbrp/results/cost_density_25/25座密度与站点方式对比报告.md) |
+| two_stage_sbrp/cost_time_smoke | cost_time_smoke | 61 | [目录](../two_stage_sbrp/results/cost_time_smoke/) |
+| two_stage_sbrp/cost_time_tradeoff | 车辆成本与学生时间权衡 | 337 | [成本时间联合优化报告](../two_stage_sbrp/results/cost_time_tradeoff/成本时间联合优化报告.md) |
+| two_stage_sbrp/density_threshold | 50座密度阈值 | 227 | [固定路网密度临界区间报告](../two_stage_sbrp/results/density_threshold/固定路网密度临界区间报告.md) |
+| two_stage_sbrp/density_threshold_25 | 25座密度阈值 | 311 | [25座与50座密度切换比较报告](../two_stage_sbrp/results/density_threshold_25/25座与50座密度切换比较报告.md)、[固定路网密度临界区间报告](../two_stage_sbrp/results/density_threshold_25/固定路网密度临界区间报告.md) |
+| two_stage_sbrp/density_threshold_refine | density_threshold_refine | 82 | [目录](../two_stage_sbrp/results/density_threshold_refine/) |
+| two_stage_sbrp/dispersion_sensitivity | 低人数与空间扩散敏感性 | 22125 | [低人数与扩散实验报告](../two_stage_sbrp/results/dispersion_sensitivity/低人数与扩散实验报告.md) |
+| two_stage_sbrp/distribution_types | 随机、成团、带状空间分布 | 4784 | [空间分布类型实验报告](../two_stage_sbrp/results/distribution_types/空间分布类型实验报告.md) |
+| two_stage_sbrp/factorial | 容量、密度与接送方式 | 116 | [容量与密度对照实验报告](../two_stage_sbrp/results/factorial/容量与密度对照实验报告.md) |
+| two_stage_sbrp/joint_pickup_25 | 人数与平均走行距离联合规则 | 959 | [人数与走行距离联合规则实验报告](../two_stage_sbrp/results/joint_pickup_25/人数与走行距离联合规则实验报告.md) |
+| two_stage_sbrp/multi_spatial | 多空间样本与容量比较 | 1840 | [多空间分布对照报告](../two_stage_sbrp/results/multi_spatial/多空间分布对照报告.md) |
+| two_stage_sbrp/pilot | pilot | 19 | [目录](../two_stage_sbrp/results/pilot/) |
+| two_stage_sbrp/strict_pickup_25 | 严格线路约束与人数/步行联合规则 | 926 | [严格线路约束混合接送实验报告](../two_stage_sbrp/results/strict_pickup_25/严格线路约束混合接送实验报告.md) |
+| two_stage_sbrp/strict_size_only_25 | 严格线路约束：仅按局部人数选择混合接送 | 369 | [仅人数门槛实验报告](../two_stage_sbrp/results/strict_size_only_25/仅人数门槛实验报告.md) |
+| mixedride_reproduction/archive_before_direct_lower_bound | archive_before_direct_lower_bound | 16 | [目录](../mixedride_reproduction/results/archive_before_direct_lower_bound/) |
+| mixedride_reproduction/assumed_stops | assumed_stops | 31 | [假设站点优化报告](../mixedride_reproduction/results/assumed_stops/假设站点优化报告.md) |
+| mixedride_reproduction/assumed_stops_stress | assumed_stops_stress | 17 | [假设站点优化报告](../mixedride_reproduction/results/assumed_stops_stress/假设站点优化报告.md) |
+| mixedride_reproduction/initial | initial | 30 | [目录](../mixedride_reproduction/results/initial/) |
+| mixedride_reproduction/mixed_stop_extension | mixed_stop_extension | 48 | [混乘站点优化报告](../mixedride_reproduction/results/mixed_stop_extension/混乘站点优化报告.md) |
+| mixedride_reproduction/paper_checked | paper_checked | 15 | [目录](../mixedride_reproduction/results/paper_checked/) |
+| mixedride_reproduction/quick | quick | 35 | [目录](../mixedride_reproduction/results/quick/) |
+| mixedride_reproduction/repeat_a | repeat_a | 5 | [目录](../mixedride_reproduction/results/repeat_a/) |
+| mixedride_reproduction/repeat_b | repeat_b | 5 | [目录](../mixedride_reproduction/results/repeat_b/) |
+
+逐车参数一般包含实际用车、线路里程、行驶/服务时间、人数与装载率；学生表包含车内时间及步行时间。各轮口径有所不同，请结合对应报告解释，避免跨轮直接比较。

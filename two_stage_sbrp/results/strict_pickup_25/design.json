@@ -1,0 +1,132 @@
+{
+  "source": "/Users/sylvia/Documents/research/two_stage_sbrp/data/StudentsFinal.csv",
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "students": 178,
+  "capacity": 25,
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "bounds_m": [
+    [
+      -4745.995603052927,
+      -7193.308760278818
+    ],
+    [
+      5713.030116346493,
+      6899.116025529874
+    ]
+  ],
+  "area_km2": 147.39303328347498,
+  "thresholds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "populations": [
+    {
+      "label": "original",
+      "spatial_seed": null,
+      "role": "threshold_selection"
+    },
+    {
+      "label": "validation_20261202",
+      "spatial_seed": 20261202,
+      "role": "heldout"
+    },
+    {
+      "label": "validation_20261203",
+      "spatial_seed": 20261203,
+      "role": "heldout"
+    }
+  ],
+  "sigma_m": 200.0,
+  "beta": 0.5,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 20.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 178
+  },
+  "solver_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "iterations": 5000,
+  "cluster_seed": 0,
+  "selection_rule": "original only; frozen m and r on heldouts; ties within 1e-6 favor lower m and larger r",
+  "cluster_rule": "fixed original candidate clusters per population; cluster of size >= m uses its center; others at homes; singleton always home",
+  "candidate_sharing": "map all own best snapshots into every compatible target layout; target group must stay on one source vehicle; rescore school order",
+  "limitations": [
+    "school proxies; planar Manhattan distance; no real streets or depot legs",
+    "all ordinary pupils; one morning route per vehicle",
+    "candidate clusters depend on 25-seat and walking limits; observed maximum not population density",
+    "no individual ride-time hard constraint",
+    "two synthetic validation populations are an initial check, not external validation",
+    "finite stochastic search, no global optimality"
+  ],
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "counts": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "mean_limits_m": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    null
+  ],
+  "walking_weights": [
+    1.0,
+    5.0
+  ],
+  "rule": "cluster iff size >= m and mean walking distance <= r; singleton at home",
+  "sensitivity": "eta multiplies walking time; within each fixed layout route ranking does not depend on eta",
+  "source_design_sha256": "b574e9879d417b61c391595b6b02f95d99e73e3e29af91a35bdfd12b7480bd2b",
+  "route_limits": {
+    "distance_km": 10.0,
+    "duration_min": 30.0,
+    "pickup_stops": 3
+  },
+  "fleet_rule": "upper 178, one simultaneous morning route per vehicle; actual count optimized; prior upper 14 infeasible",
+  "stop_count_definition": "at most 3 pickup stops; all school visits counted separately, as explicitly confirmed by user",
+  "route_time_definition": "first pickup arrival to final school drop-off completion, driving plus pickup/drop service, no depot legs",
+  "route_constraints": "hard distance <=10km, duration <=30min, pickup stops <=3; no penalty relaxation or excluded pupils",
+  "walking_reweighting": "eta=1 and5 share route pool; fixed-layout walking is constant"
+}

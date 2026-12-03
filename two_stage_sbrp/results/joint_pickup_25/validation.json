@@ -1,0 +1,14 @@
+{
+  "new_searches_audited": 285,
+  "unique_selected_layouts_audited": 57,
+  "rule_weight_results": 435,
+  "student_distance_checks": 10146,
+  "all_students_once": true,
+  "capacity_walk_fleet_checked": true,
+  "fixed_candidate_clusters": true,
+  "shared_pool_minima_checked": true,
+  "heldout_rules_not_reselected": true,
+  "eta_reweighting_verified": true,
+  "recommended_plans_audited": 15,
+  "global_optimality_proven": false
+}

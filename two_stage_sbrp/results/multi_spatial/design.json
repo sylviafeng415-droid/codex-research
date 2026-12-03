@@ -1,0 +1,35 @@
+{
+  "spatial_seeds": [
+    20261127,
+    20261128,
+    20261129,
+    20261130,
+    20261131
+  ],
+  "counts": [
+    15,
+    25,
+    30,
+    35,
+    40,
+    50,
+    100,
+    300,
+    900
+  ],
+  "capacities": [
+    25,
+    50
+  ],
+  "solver_seeds": [
+    0,
+    1,
+    2
+  ],
+  "iterations": 20,
+  "ants": 10,
+  "school_positions_fixed": true,
+  "area_km2": 9,
+  "distribution_family": "uniform; nested within each population",
+  "note": "five spatial samples; three solver seeds within each sample; not 15 independent populations"
+}

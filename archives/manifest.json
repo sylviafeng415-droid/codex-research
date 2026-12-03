@@ -1,0 +1,475 @@
+{
+  "format": "tar.xz",
+  "generated": "2026-12-03",
+  "entries": [
+    {
+      "experiment": "address_density",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/address_density",
+      "archive": "archives/two_stage_sbrp__address_density.tar.xz",
+      "sha256": "302a949f3cb1cfd6a2b58be8aeccb55b5254045c26589314ad362d9af2e1cb4d",
+      "bytes": 14368388,
+      "files": 2244,
+      "uncompressed_bytes": 88839333,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "2d785e1a780c9b3b6390666f3ec53151c3d9b98496efc6e9c7e83c5c325960ef"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part002",
+          "bytes": 2000000,
+          "sha256": "38ac55ae7f29e5f8079ff572b6afc2e0616718316eb928d68ac6036c1090c6ae"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part003",
+          "bytes": 2000000,
+          "sha256": "c79ae4a7b1d16de4c2b408e1c6affefb899663b3652f2ca7e5fe0c67f865fe86"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part004",
+          "bytes": 2000000,
+          "sha256": "6783056ccde257949ad0431269504baf4e0cbec9d2e7fec636e2239e679d57bf"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part005",
+          "bytes": 2000000,
+          "sha256": "7e2c62a53786d5838d82516a58745f03538644c8b05f02e24d5c7e415927e2d9"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part006",
+          "bytes": 2000000,
+          "sha256": "f1365cb29f442a9f692717667415bf6a67143842f4f3ab8fecd21dbf517d7fce"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part007",
+          "bytes": 2000000,
+          "sha256": "909ae41249e257134bb3a047e41510f6c60cbe6ae93c17a7057601e7fbcb31d6"
+        },
+        {
+          "path": "archives/two_stage_sbrp__address_density.tar.xz.part008",
+          "bytes": 368388,
+          "sha256": "c11be1b652658f7c977c18785f2b94bb95a4370b77e3ea87b12edd0d2b64eacc"
+        }
+      ]
+    },
+    {
+      "experiment": "all_general",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/all_general",
+      "archive": "archives/two_stage_sbrp__all_general.tar.xz",
+      "sha256": "fd045f2213784d6b51f6e12b4487f91fe5099f56a1019825b018f97a00e58bae",
+      "bytes": 951676,
+      "files": 25,
+      "uncompressed_bytes": 1292086
+    },
+    {
+      "experiment": "cluster_threshold_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/cluster_threshold_25",
+      "archive": "archives/two_stage_sbrp__cluster_threshold_25.tar.xz",
+      "sha256": "58ee5bc22d7f64aa5bf7dfbfe7713aae2cea9d622eb2755c66307785dca757b0",
+      "bytes": 1913668,
+      "files": 387,
+      "uncompressed_bytes": 31035329
+    },
+    {
+      "experiment": "cluster_threshold_walking",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/cluster_threshold_walking",
+      "archive": "archives/two_stage_sbrp__cluster_threshold_walking.tar.xz",
+      "sha256": "d051a94f8b6dc68ae65b595ae2eeb327276345713573b6d44bf100d9a9a27e64",
+      "bytes": 237356,
+      "files": 10,
+      "uncompressed_bytes": 3681676
+    },
+    {
+      "experiment": "cost_density_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/cost_density_25",
+      "archive": "archives/two_stage_sbrp__cost_density_25.tar.xz",
+      "sha256": "5db2dcccaaf4b586718a3be65799128d1c18607fc075b5d72a69c98f60fca628",
+      "bytes": 3778708,
+      "files": 1572,
+      "uncompressed_bytes": 39698461,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__cost_density_25.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "93eafa893906561d10418d3025eeb3fce5bd0bf788086b58f0a34cf7325ec928"
+        },
+        {
+          "path": "archives/two_stage_sbrp__cost_density_25.tar.xz.part002",
+          "bytes": 1778708,
+          "sha256": "a7d59ff052978f4a7eae20cf90c42687b387e48edd5336184d84fd86c77ab76e"
+        }
+      ]
+    },
+    {
+      "experiment": "cost_time_smoke",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/cost_time_smoke",
+      "archive": "archives/two_stage_sbrp__cost_time_smoke.tar.xz",
+      "sha256": "9d9dd6447d49926a1a756fdfde0d5b328676da4e7f9afd596be5cab41572f9e8",
+      "bytes": 50996,
+      "files": 61,
+      "uncompressed_bytes": 550284
+    },
+    {
+      "experiment": "cost_time_tradeoff",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/cost_time_tradeoff",
+      "archive": "archives/two_stage_sbrp__cost_time_tradeoff.tar.xz",
+      "sha256": "44d1cec2c2f9a4f7452bb0ab57f0fa7835dee6d98728f04dda9d49cef1b9dfa5",
+      "bytes": 1130324,
+      "files": 337,
+      "uncompressed_bytes": 12930519
+    },
+    {
+      "experiment": "density_threshold",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/density_threshold",
+      "archive": "archives/two_stage_sbrp__density_threshold.tar.xz",
+      "sha256": "7bcc28c34c465e8e0e8d9e8e3d58d01bf979b317d9a72aa686b93d478e9a17b1",
+      "bytes": 557208,
+      "files": 227,
+      "uncompressed_bytes": 4784167
+    },
+    {
+      "experiment": "density_threshold_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/density_threshold_25",
+      "archive": "archives/two_stage_sbrp__density_threshold_25.tar.xz",
+      "sha256": "b70d60c38fd88eb9a875f320022f0011720c0b369f3146f4c7c79ed156a368d9",
+      "bytes": 779540,
+      "files": 311,
+      "uncompressed_bytes": 5405336
+    },
+    {
+      "experiment": "density_threshold_refine",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/density_threshold_refine",
+      "archive": "archives/two_stage_sbrp__density_threshold_refine.tar.xz",
+      "sha256": "c440c41f7574e2a222d64dbb695c7c9412188032dc9cb22b85e469133daf6ba8",
+      "bytes": 34184,
+      "files": 82,
+      "uncompressed_bytes": 325132
+    },
+    {
+      "experiment": "dispersion_sensitivity",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/dispersion_sensitivity",
+      "archive": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz",
+      "sha256": "0e1b7d2df3b95e8a02b3f00c0e4f20e8135d32237642b95a44f6d69d8526451f",
+      "bytes": 18755684,
+      "files": 22125,
+      "uncompressed_bytes": 138972944,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "3852f57e0753146f69bc2cff7e08b1949260dea79a98753db9ef05911220e309"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part002",
+          "bytes": 2000000,
+          "sha256": "be53ce36953bc575398006330314c273c8da9a197424b913ac602099c870713a"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part003",
+          "bytes": 2000000,
+          "sha256": "b0f0cafca504972d78091cf8c7cb7bf14747ea61a64f1e0365b529e34bbcbca4"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part004",
+          "bytes": 2000000,
+          "sha256": "3d04d6e78ffbbf747705c249a5d0604349f485715e88014d13339af637965f92"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part005",
+          "bytes": 2000000,
+          "sha256": "c3a8258a0bbeb4ce9ff418a61a6cc67d4eca99db8ede70fcb949508f3f11a233"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part006",
+          "bytes": 2000000,
+          "sha256": "82340299e0493bfed02cc30b7c216e4a3e771b89da9da09aaaf351eb376cd5b2"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part007",
+          "bytes": 2000000,
+          "sha256": "21c81801813a79deeb8daf0c31323efa8f3ecc90224d19eb8a66ef26a4bb4392"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part008",
+          "bytes": 2000000,
+          "sha256": "df9e542c4550b3c24e51de15e1c794562303acb19f5e563cc456c335793ac5ff"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part009",
+          "bytes": 2000000,
+          "sha256": "3e9221f072c1a18b19bfd68a699e74f612f2c7c0a50c178ab375f837a2642ecb"
+        },
+        {
+          "path": "archives/two_stage_sbrp__dispersion_sensitivity.tar.xz.part010",
+          "bytes": 755684,
+          "sha256": "54ec249b4d286a32d3384f65cca17380633abc6e9166596646f92f9c9a00d347"
+        }
+      ]
+    },
+    {
+      "experiment": "distribution_types",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/distribution_types",
+      "archive": "archives/two_stage_sbrp__distribution_types.tar.xz",
+      "sha256": "f0d075dd85cbee635bf6cdaf18e09cfc239b1ceb0bfe4f6f80b29c418713700d",
+      "bytes": 18774004,
+      "files": 4784,
+      "uncompressed_bytes": 121217468,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "aa18db7e4d2ae79aa12866a421bc4aa6bd02e96b00bf485194c96505ebfe0ec5"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part002",
+          "bytes": 2000000,
+          "sha256": "73c449ee04c238afcc6738cc036987363e8f533d767de63208e5500b545bd8b8"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part003",
+          "bytes": 2000000,
+          "sha256": "e48559801ebe13445be8d66d931ec5d69b0ed38c793d09ed6aaa6879e86b2e07"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part004",
+          "bytes": 2000000,
+          "sha256": "18bfa543ea508bffa2fa64ef98ea8ca3aaaf8f64962a382bb2f8e4ff0b02b9e2"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part005",
+          "bytes": 2000000,
+          "sha256": "860a30266afb6d1c196a8c480b508442b0ae4c6c5ee609bc2fae45607a2a2edd"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part006",
+          "bytes": 2000000,
+          "sha256": "00dc56c3003939e3c9efa3cd388d7378ac34a42be3242dc9ee17880f5a9d6d09"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part007",
+          "bytes": 2000000,
+          "sha256": "e696f29be264519f267afaa19ee9d1522b419322af02820bfb9e94b7ec202378"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part008",
+          "bytes": 2000000,
+          "sha256": "a07a431f8f3d91f864ed05f556db71805c48f3b3ef2faad3a6fe0b1afb354e77"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part009",
+          "bytes": 2000000,
+          "sha256": "f0e7cc6cc738dc235aba45466a965e97012165174092ddc2d716aa82294d04c2"
+        },
+        {
+          "path": "archives/two_stage_sbrp__distribution_types.tar.xz.part010",
+          "bytes": 774004,
+          "sha256": "20db845f1350fb100e230e8879d3328f5ac59d490e7628a40e7c03826b793ccc"
+        }
+      ]
+    },
+    {
+      "experiment": "factorial",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/factorial",
+      "archive": "archives/two_stage_sbrp__factorial.tar.xz",
+      "sha256": "4c32aa128b1557629bad7983e153e38f4b1d7534c5126cece4c8b9919e925329",
+      "bytes": 478016,
+      "files": 116,
+      "uncompressed_bytes": 4189608
+    },
+    {
+      "experiment": "joint_pickup_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/joint_pickup_25",
+      "archive": "archives/two_stage_sbrp__joint_pickup_25.tar.xz",
+      "sha256": "6d7c2391fdaa2731df3ecc9204f847124e21b42a91fc0047928ced24e7922558",
+      "bytes": 4045484,
+      "files": 959,
+      "uncompressed_bytes": 98347827,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__joint_pickup_25.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "45fba7e03ac8725d211300ab85a26ded2a41f758b081506e293662041b28ff28"
+        },
+        {
+          "path": "archives/two_stage_sbrp__joint_pickup_25.tar.xz.part002",
+          "bytes": 2000000,
+          "sha256": "815429883188d9d5066ea9730a89872242ba9809855c16cdc6245b876907ff1e"
+        },
+        {
+          "path": "archives/two_stage_sbrp__joint_pickup_25.tar.xz.part003",
+          "bytes": 45484,
+          "sha256": "b61782b1ec9be996e0d5b3e8ffb5daa98e6b30225f1e2472b7214bd11704e2e1"
+        }
+      ]
+    },
+    {
+      "experiment": "multi_spatial",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/multi_spatial",
+      "archive": "archives/two_stage_sbrp__multi_spatial.tar.xz",
+      "sha256": "6acc389b7f03ab632c526b3451b7e921c30e23c9dcbfb2107fa0f04ae1549112",
+      "bytes": 2360120,
+      "files": 1840,
+      "uncompressed_bytes": 25625421,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__multi_spatial.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "67cd1e693d21717371625e79a662658342badbb757c7dfec17cf1342521c270a"
+        },
+        {
+          "path": "archives/two_stage_sbrp__multi_spatial.tar.xz.part002",
+          "bytes": 360120,
+          "sha256": "c164944434d48a7ad55f28376b71822b5d91cc7b37e05520bcc305e6101cf47a"
+        }
+      ]
+    },
+    {
+      "experiment": "pilot",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/pilot",
+      "archive": "archives/two_stage_sbrp__pilot.tar.xz",
+      "sha256": "fd1a7702ecac82a1052bf2dbebba2ba89f8d46ec217f3c01725fa647b13fa7f6",
+      "bytes": 965868,
+      "files": 19,
+      "uncompressed_bytes": 1191424
+    },
+    {
+      "experiment": "strict_pickup_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/strict_pickup_25",
+      "archive": "archives/two_stage_sbrp__strict_pickup_25.tar.xz",
+      "sha256": "23198b4e5200cea7746486361bb8641b332b968aab18b40aa60e3b2f787ba1ca",
+      "bytes": 3309184,
+      "files": 926,
+      "uncompressed_bytes": 57428007,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__strict_pickup_25.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "4856fe05939660144ed3b44797e333ef451666678cc081bd07ed2ad7b5910472"
+        },
+        {
+          "path": "archives/two_stage_sbrp__strict_pickup_25.tar.xz.part002",
+          "bytes": 1309184,
+          "sha256": "50a15bc26c6713abd1a8d757ac79ba6870e4c95cc58698ecfb78efe6bdc99737"
+        }
+      ]
+    },
+    {
+      "experiment": "strict_size_only_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/strict_size_only_25",
+      "archive": "archives/two_stage_sbrp__strict_size_only_25.tar.xz",
+      "sha256": "587fc4073c90d81af09aa5118905f8b81b83f02ef59551a7e571ca287dacc9e2",
+      "bytes": 1269416,
+      "files": 369,
+      "uncompressed_bytes": 20111013
+    },
+    {
+      "experiment": "archive_before_direct_lower_bound",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/archive_before_direct_lower_bound",
+      "archive": "archives/mixedride_reproduction__archive_before_direct_lower_bound.tar.xz",
+      "sha256": "4e0f99a8a311da54ffd475b8f4e28c8aafe07c114d7ce0071da60be43a5f74ab",
+      "bytes": 24008,
+      "files": 16,
+      "uncompressed_bytes": 289950
+    },
+    {
+      "experiment": "assumed_stops",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/assumed_stops",
+      "archive": "archives/mixedride_reproduction__assumed_stops.tar.xz",
+      "sha256": "bf914184241db82eab471c9a997b00206c479c358e76abb4f9f24cab2a81b61a",
+      "bytes": 11992,
+      "files": 31,
+      "uncompressed_bytes": 337137
+    },
+    {
+      "experiment": "assumed_stops_stress",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/assumed_stops_stress",
+      "archive": "archives/mixedride_reproduction__assumed_stops_stress.tar.xz",
+      "sha256": "dab9d9f59e7109d920756c72ddd46d224d223390af9065bad355a5089f81861b",
+      "bytes": 15628,
+      "files": 17,
+      "uncompressed_bytes": 161032
+    },
+    {
+      "experiment": "initial",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/initial",
+      "archive": "archives/mixedride_reproduction__initial.tar.xz",
+      "sha256": "4081383145188e5aabbfa703bbbc064b58d22543b84f14a59f90e92486e0512b",
+      "bytes": 38640,
+      "files": 30,
+      "uncompressed_bytes": 555172
+    },
+    {
+      "experiment": "mixed_stop_extension",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/mixed_stop_extension",
+      "archive": "archives/mixedride_reproduction__mixed_stop_extension.tar.xz",
+      "sha256": "d79a3605e25c574576ed8c84165a6917185aa7f73d2622b7ef8eba1c6a311e57",
+      "bytes": 596120,
+      "files": 48,
+      "uncompressed_bytes": 1530501
+    },
+    {
+      "experiment": "paper_checked",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/paper_checked",
+      "archive": "archives/mixedride_reproduction__paper_checked.tar.xz",
+      "sha256": "de59d532e0b9518422d0a2c1fe430a6411912c6cd76e1abcbac615dde21475fb",
+      "bytes": 24184,
+      "files": 15,
+      "uncompressed_bytes": 291536
+    },
+    {
+      "experiment": "quick",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/quick",
+      "archive": "archives/mixedride_reproduction__quick.tar.xz",
+      "sha256": "10084dba67e5463d409bdafef6b6e89251b26870e1e2442122e5094cb84158f0",
+      "bytes": 501288,
+      "files": 35,
+      "uncompressed_bytes": 1143873
+    },
+    {
+      "experiment": "repeat_a",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/repeat_a",
+      "archive": "archives/mixedride_reproduction__repeat_a.tar.xz",
+      "sha256": "4710305ba01c6a95ea841e3d9d08073054b5a05c76a96a83b938a19ebf782fb1",
+      "bytes": 11256,
+      "files": 5,
+      "uncompressed_bytes": 132567
+    },
+    {
+      "experiment": "repeat_b",
+      "category": "mixedride_reproduction",
+      "prefix": "mixedride_reproduction/results/repeat_b",
+      "archive": "archives/mixedride_reproduction__repeat_b.tar.xz",
+      "sha256": "53c1ed4edba123d8935847e87cb536c2505bd455a1982b864ee293ca44ed0a86",
+      "bytes": 11260,
+      "files": 5,
+      "uncompressed_bytes": 132567
+    }
+  ]
+}

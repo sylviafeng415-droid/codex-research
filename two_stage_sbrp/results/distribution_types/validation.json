@@ -1,0 +1,10 @@
+{
+  "saved_solutions_checked": 1080,
+  "fixed_schools": true,
+  "fixed_rectangle": true,
+  "paired_pupils_across_modes_and_capacities": true,
+  "matched_school_labels_across_families": true,
+  "nested_coordinates": true,
+  "all_ordinary": true,
+  "student_schedules_recomputed": true
+}

@@ -1,0 +1,80 @@
+{
+  "source": "/Users/sylvia/Documents/research/two_stage_sbrp/data/StudentsFinal.csv",
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "baseline_students": 178,
+  "counts": [
+    50,
+    100,
+    178,
+    300,
+    600,
+    900,
+    1200,
+    1800
+  ],
+  "spatial_seeds": [
+    20261127,
+    20261128,
+    20261129,
+    20261130,
+    20261131
+  ],
+  "capacities": [
+    25,
+    50
+  ],
+  "solver_seeds": [
+    0,
+    1,
+    2
+  ],
+  "iterations": 20,
+  "ants": 10,
+  "sigma_m": 200,
+  "bounds_m": [
+    [
+      -4745.995603052927,
+      -7193.308760278818
+    ],
+    [
+      5713.030116346493,
+      6899.116025529874
+    ]
+  ],
+  "area_km2": 147.39303328347498,
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "school_source_counts": {
+    "15881": 54,
+    "20259": 92,
+    "20517": 32
+  },
+  "source_coordinate_count": 178,
+  "baseline_separate_from_generated_populations": true,
+  "eligibility": "all sampled pupils retained",
+  "workers": 2,
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "expected_runs": 492
+}

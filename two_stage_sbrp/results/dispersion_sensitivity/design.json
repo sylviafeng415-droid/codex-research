@@ -1,0 +1,404 @@
+{
+  "configurations": [
+    {
+      "key": "uniform",
+      "family": "uniform",
+      "sigma_m": 0,
+      "name": "均匀随机"
+    },
+    {
+      "key": "clustered_s100",
+      "family": "clustered",
+      "sigma_m": 100,
+      "name": "四团 σ=100m"
+    },
+    {
+      "key": "clustered_s300",
+      "family": "clustered",
+      "sigma_m": 300,
+      "name": "四团 σ=300m"
+    },
+    {
+      "key": "clustered_s900",
+      "family": "clustered",
+      "sigma_m": 900,
+      "name": "四团 σ=900m"
+    },
+    {
+      "key": "clustered_s1800",
+      "family": "clustered",
+      "sigma_m": 1800,
+      "name": "四团 σ=1800m"
+    },
+    {
+      "key": "ribbon_s50",
+      "family": "ribbon",
+      "sigma_m": 50,
+      "name": "斜带 σ=50m"
+    },
+    {
+      "key": "ribbon_s200",
+      "family": "ribbon",
+      "sigma_m": 200,
+      "name": "斜带 σ=200m"
+    },
+    {
+      "key": "ribbon_s600",
+      "family": "ribbon",
+      "sigma_m": 600,
+      "name": "斜带 σ=600m"
+    },
+    {
+      "key": "ribbon_s1800",
+      "family": "ribbon",
+      "sigma_m": 1800,
+      "name": "斜带 σ=1800m"
+    }
+  ],
+  "counts": [
+    5,
+    10,
+    15,
+    25,
+    35,
+    50,
+    100,
+    178,
+    300
+  ],
+  "spatial_seeds": [
+    20261127,
+    20261128,
+    20261129,
+    20261130,
+    20261131
+  ],
+  "solver_seeds": [
+    0,
+    1,
+    2
+  ],
+  "capacities": [
+    25,
+    50
+  ],
+  "iterations": 20,
+  "ants": 10,
+  "workers": 3,
+  "area_km2": 147.39303328347498,
+  "bounds_m": [
+    [
+      -4745.995603052927,
+      -7193.308760278818
+    ],
+    [
+      5713.030116346493,
+      6899.116025529874
+    ]
+  ],
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "geometry": {
+    "uniform": {
+      "family": "uniform",
+      "name": "均匀随机",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "IID uniform positions in the fixed rectangle, conditional on fixed N",
+      "sigma_m": 0,
+      "configuration": "uniform",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "clustered_s100": {
+      "family": "clustered",
+      "name": "四团聚集",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "equal-weight four-component Gaussian mixture; per-axis sigma 100m; reflected boundaries",
+      "centers_m": [
+        [
+          -2445.009944785055,
+          -3811.1268116847323
+        ],
+        [
+          3202.8639436906324,
+          -3811.1268116847323
+        ],
+        [
+          -1817.4684016210895,
+          2953.2370855034405
+        ],
+        [
+          3202.8639436906324,
+          3516.9340769357877
+        ]
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "sigma_m": 100,
+      "configuration": "clustered_s100",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "clustered_s300": {
+      "family": "clustered",
+      "name": "四团聚集",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "equal-weight four-component Gaussian mixture; per-axis sigma 300m; reflected boundaries",
+      "centers_m": [
+        [
+          -2445.009944785055,
+          -3811.1268116847323
+        ],
+        [
+          3202.8639436906324,
+          -3811.1268116847323
+        ],
+        [
+          -1817.4684016210895,
+          2953.2370855034405
+        ],
+        [
+          3202.8639436906324,
+          3516.9340769357877
+        ]
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "sigma_m": 300,
+      "configuration": "clustered_s300",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "clustered_s900": {
+      "family": "clustered",
+      "name": "四团聚集",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "equal-weight four-component Gaussian mixture; per-axis sigma 900m; reflected boundaries",
+      "centers_m": [
+        [
+          -2445.009944785055,
+          -3811.1268116847323
+        ],
+        [
+          3202.8639436906324,
+          -3811.1268116847323
+        ],
+        [
+          -1817.4684016210895,
+          2953.2370855034405
+        ],
+        [
+          3202.8639436906324,
+          3516.9340769357877
+        ]
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "sigma_m": 900,
+      "configuration": "clustered_s900",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "clustered_s1800": {
+      "family": "clustered",
+      "name": "四团聚集",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "equal-weight four-component Gaussian mixture; per-axis sigma 1800m; reflected boundaries",
+      "centers_m": [
+        [
+          -2445.009944785055,
+          -3811.1268116847323
+        ],
+        [
+          3202.8639436906324,
+          -3811.1268116847323
+        ],
+        [
+          -1817.4684016210895,
+          2953.2370855034405
+        ],
+        [
+          3202.8639436906324,
+          3516.9340769357877
+        ]
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "sigma_m": 1800,
+      "configuration": "clustered_s1800",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "ribbon_s50": {
+      "family": "ribbon",
+      "name": "斜向带状",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "uniform along fixed SW-NE centerline, Gaussian perpendicular displacement sigma 50m; reflected boundaries",
+      "start_m": [
+        -2654.190459173043,
+        -6488.687520988384
+      ],
+      "end_m": [
+        3621.22497246661,
+        6194.49478623944
+      ],
+      "sigma_m": 50,
+      "configuration": "ribbon_s50",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "ribbon_s200": {
+      "family": "ribbon",
+      "name": "斜向带状",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "uniform along fixed SW-NE centerline, Gaussian perpendicular displacement sigma 200m; reflected boundaries",
+      "start_m": [
+        -2654.190459173043,
+        -6488.687520988384
+      ],
+      "end_m": [
+        3621.22497246661,
+        6194.49478623944
+      ],
+      "sigma_m": 200,
+      "configuration": "ribbon_s200",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "ribbon_s600": {
+      "family": "ribbon",
+      "name": "斜向带状",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "uniform along fixed SW-NE centerline, Gaussian perpendicular displacement sigma 600m; reflected boundaries",
+      "start_m": [
+        -2654.190459173043,
+        -6488.687520988384
+      ],
+      "end_m": [
+        3621.22497246661,
+        6194.49478623944
+      ],
+      "sigma_m": 600,
+      "configuration": "ribbon_s600",
+      "canonicalize_equivalent_home_stops": true
+    },
+    "ribbon_s1800": {
+      "family": "ribbon",
+      "name": "斜向带状",
+      "school_assignment": "balanced school labels independent of positions",
+      "school_proportions": [
+        54,
+        92,
+        32
+      ],
+      "fixed_n_conditioned": true,
+      "description": "uniform along fixed SW-NE centerline, Gaussian perpendicular displacement sigma 1800m; reflected boundaries",
+      "start_m": [
+        -2654.190459173043,
+        -6488.687520988384
+      ],
+      "end_m": [
+        3621.22497246661,
+        6194.49478623944
+      ],
+      "sigma_m": 1800,
+      "configuration": "ribbon_s1800",
+      "canonicalize_equivalent_home_stops": true
+    }
+  },
+  "school_proportions": [
+    54,
+    92,
+    32
+  ],
+  "school_labels_independent_of_positions": true,
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "canonicalize_equivalent_home_stops": true,
+  "exact_reference_counts": [
+    5,
+    10
+  ],
+  "exact_scope": "global pickup/school order for one bus and fixed selected stops, not global stop-location optimization",
+  "expected_runs": 4860,
+  "expected_exact_references": 360
+}

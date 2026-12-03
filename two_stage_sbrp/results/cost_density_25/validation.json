@@ -1,0 +1,14 @@
+{
+  "raw_searches_audited": 372,
+  "selected_plans_audited": 186,
+  "paired_comparisons": 93,
+  "all_students_once": true,
+  "capacity_and_walk_checked": true,
+  "paired_populations_identical": true,
+  "school_positions_fixed": true,
+  "costs_and_student_schedules_recomputed": true,
+  "common_pool_minima_checked": true,
+  "weight_sweep_monotonic": true,
+  "equal_home_layouts_equal_results": true,
+  "global_optimality_proven": false
+}

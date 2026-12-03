@@ -1,0 +1,20 @@
+{
+  "scenario": "all-general",
+  "students": 178,
+  "fixed_addresses": 0,
+  "wheelchair_students": 0,
+  "seeds_audited": 3,
+  "unit_tests_passed": 6,
+  "table_reconciliations": [
+    "178 students",
+    "vehicle time = driving + pickup + dropoff",
+    "event time decomposition matches route sums",
+    "passenger commuting totals match optimization objective"
+  ],
+  "saved_xlsx_checks": [
+    "cached formulas and grand totals",
+    "weighted mean commute",
+    "V07 duration and max passenger ride"
+  ],
+  "best_seed": 2
+}

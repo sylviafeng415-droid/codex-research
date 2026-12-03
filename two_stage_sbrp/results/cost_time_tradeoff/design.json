@@ -1,0 +1,43 @@
+{
+  "source": "/Users/sylvia/Documents/research/two_stage_sbrp/data/StudentsFinal.csv",
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "capacities": [
+    25,
+    50
+  ],
+  "modes": [
+    "door",
+    "cluster"
+  ],
+  "beta_grid": [
+    0.0,
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0,
+    null
+  ],
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "iterations": 5000,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 20.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 14
+  },
+  "workers": 2,
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "expected_search_runs": 84,
+  "raw_objectives": [
+    "operator cost f*K+c*D",
+    "student ride minutes + eta*walking minutes"
+  ],
+  "monetary_weight": "beta in yuan per student-minute, assumed sensitivity coefficient, not fare",
+  "candidate_pool": "within each capacity and stop layout, union best snapshots across weights and seeds; reselect all weights on same pool"
+}

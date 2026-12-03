@@ -1,0 +1,11 @@
+{
+  "saved_path_audits_passed": 6,
+  "allocation_checks_passed": 6,
+  "all_178_students_retained": true,
+  "identity_mapping": "UNVERIFIED; two explicitly labeled policies",
+  "tests": [
+    "policy totals 54/114 movable regular students",
+    "all wheelchair points protected",
+    "fixed-stop deletion rejected"
+  ]
+}

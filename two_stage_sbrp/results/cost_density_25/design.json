@@ -1,0 +1,87 @@
+{
+  "source": "/Users/sylvia/Documents/research/two_stage_sbrp/data/StudentsFinal.csv",
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "capacity": 25,
+  "counts": [
+    50,
+    100,
+    178,
+    300,
+    600,
+    900
+  ],
+  "spatial_seeds": [
+    20261127,
+    20261128,
+    20261129,
+    20261130,
+    20261131
+  ],
+  "solver_seeds": [
+    0,
+    1
+  ],
+  "betas": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "main_beta": 0.5,
+  "iterations": 5000,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 20.0,
+    "walking_multiplier": 1.0
+  },
+  "sigma_m": 200.0,
+  "bounds_m": [
+    [
+      -4745.995603052927,
+      -7193.308760278818
+    ],
+    [
+      5713.030116346493,
+      6899.116025529874
+    ]
+  ],
+  "area_km2": 147.39303328347498,
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "baseline": true,
+  "fleet_rule": "max(14, 2*ceil(N/25)); same within paired modes; one route per vehicle",
+  "population": "school-balanced empirical address resampling plus reflected 200m Gaussian jitter; nested prefixes within seed; not uniform",
+  "objective": "f*K+c*D+beta*(ride_student_min+eta*walk_student_min)",
+  "candidate_pool": "union best snapshots across weights and routing seeds within each fixed population/layout",
+  "limitations": [
+    "proxy schools and Manhattan geometry",
+    "no depot or vehicle reuse",
+    "no individual ride-time upper bound",
+    "fixed cluster layout chosen before routing; not continuous joint stop optimization",
+    "finite stochastic search; no global optimality"
+  ],
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "workers": 2,
+  "expected_runs": 372
+}

@@ -1,0 +1,6 @@
+{
+  "student_source": "https://github.com/BUILTNYU/ShoolBusRouting_MixedRide/blob/b1b704708664d02e8e5ae1983028272e2b9667a9/Synthesized_StudentAddress/StudentsFinal.csv",
+  "sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "method_doi": "10.1109/ACCESS.2019.2936922",
+  "implementation": "Independent method reconstruction with fixed D2D and wheelchair extensions"
+}

@@ -1,0 +1,12 @@
+{
+  "saved_heuristic_solutions_checked": 4860,
+  "saved_exact_reference_solutions_checked": 360,
+  "fixed_frame_and_schools": true,
+  "paired_nested_coordinates": true,
+  "small_counts_one_bus": true,
+  "capacities_equivalent_at_n_le_25": true,
+  "canonicalized_home_stop_instances": 180,
+  "equivalent_home_layouts_have_identical_mode_scores": true,
+  "exact_scope": "global pickup/school order for one bus and fixed selected stops, not global stop-location optimization",
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3"
+}
