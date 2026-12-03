@@ -470,6 +470,33 @@
       "bytes": 11260,
       "files": 5,
       "uncompressed_bytes": 132567
+    },
+    {
+      "experiment": "strict_spatial_25",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/strict_spatial_25",
+      "archive": "archives/two_stage_sbrp__strict_spatial_25.tar.xz",
+      "sha256": "b3c2a23c6354d80a744ecd685ee59421ebd50455753df7fef03c05551a3031d1",
+      "bytes": 4423352,
+      "files": 2715,
+      "uncompressed_bytes": 46895623,
+      "parts": [
+        {
+          "path": "archives/two_stage_sbrp__strict_spatial_25.tar.xz.part001",
+          "bytes": 2000000,
+          "sha256": "9bdddcfe10bb3113cfd87976e1b48ee8950827a51cb8e9ec76f7279fb39f686e"
+        },
+        {
+          "path": "archives/two_stage_sbrp__strict_spatial_25.tar.xz.part002",
+          "bytes": 2000000,
+          "sha256": "1db10cf03f6dc0209f2d8dadf9e30381d9dbbd6aa78d21eeaeb6ac67df626a83"
+        },
+        {
+          "path": "archives/two_stage_sbrp__strict_spatial_25.tar.xz.part003",
+          "bytes": 423352,
+          "sha256": "f7a054b0f82a8b93c83c87419573d8b144a2a52fdae4312f169b96334dcafea1"
+        }
+      ]
     }
   ]
 }

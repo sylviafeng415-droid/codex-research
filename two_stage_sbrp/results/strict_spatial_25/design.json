@@ -1,0 +1,337 @@
+{
+  "students": 178,
+  "capacity": 25,
+  "families": [
+    "uniform",
+    "clustered",
+    "ribbon"
+  ],
+  "family_names": {
+    "uniform": "均匀随机",
+    "clustered": "四团聚集",
+    "ribbon": "斜向带状"
+  },
+  "spatial_seeds": [
+    4101,
+    4102,
+    4103,
+    4104,
+    4105,
+    4106,
+    4107,
+    4108,
+    4109,
+    4110
+  ],
+  "populations": [
+    {
+      "label": "uniform_4101",
+      "family": "uniform",
+      "spatial_seed": 4101,
+      "role": "train"
+    },
+    {
+      "label": "uniform_4102",
+      "family": "uniform",
+      "spatial_seed": 4102,
+      "role": "train"
+    },
+    {
+      "label": "uniform_4103",
+      "family": "uniform",
+      "spatial_seed": 4103,
+      "role": "train"
+    },
+    {
+      "label": "uniform_4104",
+      "family": "uniform",
+      "spatial_seed": 4104,
+      "role": "heldout"
+    },
+    {
+      "label": "uniform_4105",
+      "family": "uniform",
+      "spatial_seed": 4105,
+      "role": "heldout"
+    },
+    {
+      "label": "uniform_4106",
+      "family": "uniform",
+      "spatial_seed": 4106,
+      "role": "heldout"
+    },
+    {
+      "label": "uniform_4107",
+      "family": "uniform",
+      "spatial_seed": 4107,
+      "role": "heldout"
+    },
+    {
+      "label": "uniform_4108",
+      "family": "uniform",
+      "spatial_seed": 4108,
+      "role": "heldout"
+    },
+    {
+      "label": "uniform_4109",
+      "family": "uniform",
+      "spatial_seed": 4109,
+      "role": "heldout"
+    },
+    {
+      "label": "uniform_4110",
+      "family": "uniform",
+      "spatial_seed": 4110,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4101",
+      "family": "clustered",
+      "spatial_seed": 4101,
+      "role": "train"
+    },
+    {
+      "label": "clustered_4102",
+      "family": "clustered",
+      "spatial_seed": 4102,
+      "role": "train"
+    },
+    {
+      "label": "clustered_4103",
+      "family": "clustered",
+      "spatial_seed": 4103,
+      "role": "train"
+    },
+    {
+      "label": "clustered_4104",
+      "family": "clustered",
+      "spatial_seed": 4104,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4105",
+      "family": "clustered",
+      "spatial_seed": 4105,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4106",
+      "family": "clustered",
+      "spatial_seed": 4106,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4107",
+      "family": "clustered",
+      "spatial_seed": 4107,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4108",
+      "family": "clustered",
+      "spatial_seed": 4108,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4109",
+      "family": "clustered",
+      "spatial_seed": 4109,
+      "role": "heldout"
+    },
+    {
+      "label": "clustered_4110",
+      "family": "clustered",
+      "spatial_seed": 4110,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4101",
+      "family": "ribbon",
+      "spatial_seed": 4101,
+      "role": "train"
+    },
+    {
+      "label": "ribbon_4102",
+      "family": "ribbon",
+      "spatial_seed": 4102,
+      "role": "train"
+    },
+    {
+      "label": "ribbon_4103",
+      "family": "ribbon",
+      "spatial_seed": 4103,
+      "role": "train"
+    },
+    {
+      "label": "ribbon_4104",
+      "family": "ribbon",
+      "spatial_seed": 4104,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4105",
+      "family": "ribbon",
+      "spatial_seed": 4105,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4106",
+      "family": "ribbon",
+      "spatial_seed": 4106,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4107",
+      "family": "ribbon",
+      "spatial_seed": 4107,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4108",
+      "family": "ribbon",
+      "spatial_seed": 4108,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4109",
+      "family": "ribbon",
+      "spatial_seed": 4109,
+      "role": "heldout"
+    },
+    {
+      "label": "ribbon_4110",
+      "family": "ribbon",
+      "spatial_seed": 4110,
+      "role": "heldout"
+    }
+  ],
+  "thresholds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    26
+  ],
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "bounds_m": [
+    [
+      -4722.772752278925,
+      -2898.8588392545266
+    ],
+    [
+      3277.2272477210754,
+      3101.1411607454734
+    ]
+  ],
+  "area_km2": 48.0,
+  "regional_density_per_km2": 3.7083333333333335,
+  "original_bounds_m": [
+    [
+      -4745.995603052927,
+      -7193.308760278818
+    ],
+    [
+      5713.030116346493,
+      6899.116025529874
+    ]
+  ],
+  "source": "data/StudentsFinal.csv",
+  "source_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "iterations": 5000,
+  "solver_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "beta": 0.5,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 20.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 178
+  },
+  "route_limits": {
+    "distance_km": 10.0,
+    "duration_min": 30.0,
+    "pickup_stops": 3
+  },
+  "cluster_seed": 0,
+  "primary_selection": "global equal-weight mean over 9 training populations; smallest m within 1e-8; fixed on 21 heldouts",
+  "secondary_selection": "family-specific rule from 3 training populations each; fixed on that family heldouts",
+  "prespecified_comparisons": [
+    "door m26",
+    "all-cluster m1",
+    "fixed m3",
+    "fixed m5",
+    "frozen global",
+    "frozen family"
+  ],
+  "school_counts": {
+    "15881": 54,
+    "20259": 92,
+    "20517": 32
+  },
+  "generation": {
+    "uniform": "IID uniform in rectangle at fixed N",
+    "clustered": "four fixed mixture centers at (.22,.24),(.76,.24),(.28,.72),(.76,.76), sigma=300m",
+    "ribbon": "SW-NE segment (.20,.05) to (.80,.95), perpendicular Gaussian sigma=200m",
+    "boundaries": "reflection; no rejection or filtering",
+    "paired": "same latent random arrays across families at each spatial seed; independent streams across seeds",
+    "school_assignment": "balanced 54/92/32 labels independent of location"
+  },
+  "candidate_clusters": "locate once per population with 25 seats and original 10-minute walk preprocessing; no subsequent mean/max walk gate",
+  "objective": "100*K + 20*D_km + 0.5*sum(ride_minutes_including_service + walk_minutes)",
+  "route_definition": "first pickup arrival through final school service completion; <=3 pickups, schools separate; no depot legs",
+  "analysis": "heldout population as unit; paired seed-level comparisons, all tested thresholds reported; exploratory bootstrap, no hypothesis p-values",
+  "limitations": [
+    "synthetic spatial families, same N and same area; does not estimate density threshold",
+    "proxy schools and Manhattan distances, no real road network",
+    "assumed coefficients and walking speeds; one morning route per vehicle",
+    "finite SA search; no global optimum certificate",
+    "48 km2 is a new controlled window; do not compare directly with old 147.393 km2 result magnitudes",
+    "walking accessibility remains in candidate generation; no walking-distance gate in size rule"
+  ],
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "code_sha256": {
+    "strict_spatial_experiment.py": "74a6d77e5bac812a67b674eb2a087317ee879d86788a8c5e8e81023bbfa0a56c",
+    "two_stage.py": "b944a4538730852f14cbd434a72b661e15a9897e86e9e0505dcf976741a70312",
+    "strict_route_solver.py": "8014eee001dd366bd8b9cb90088142ea4065ed454512dbcc2107124a2d8de73b",
+    "strict_pickup_experiment.py": "9f2b8ab4f094d901e9cefe81953bda686c2ce78e4b6819e46fd29258af23c247",
+    "cluster_threshold_experiment.py": "ad26709d51390aa677d964a581fbbf823acf75ae995df96e179e794b91ea8877",
+    "cost_time_solver.py": "74a7734299e0c2043eae957578a5b1cb95435592aedbf4778f08ab0c4ce51bca",
+    "cost_time_experiment.py": "9d5399b4eafe9d7e427290c823933e513640a0ea0fc633384dfd50d7c1e108b7",
+    "distribution_experiment.py": "c22dae3982fc3a7ecfe2f2070e03754048effa5738752b9f85b32d398ebf190e"
+  }
+}

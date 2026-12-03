@@ -1,3 +1,21 @@
+# 严格线路约束：空间分布稳健性实验（2026-12-03）
+
+新增 `strict_spatial_experiment.py`、`report_strict_spatial.py`、`audit_strict_spatial.py`、`test_strict_spatial.py`。
+均匀随机、四团聚集、斜向带状各10套178人样本；每类3套训练、7套验证，统一48平方公里窗口、固定校址和校际人数。25座、≤10km、≤30min、最多3个上车站，学校另列。
+扫描m1—11及m26全到户：181种不同布局、905次新搜索；9套训练样本选m，先冻结规则再排线验证21套样本。统一与各分布门槛均选m1，等价全部聚类；固定m3/m5保留为折中对照。
+
+```bash
+python -m unittest -v test_strict_spatial test_strict_route test_cluster_threshold
+# 新求解请使用新目录，避免覆盖已保存的历史冻结记录：
+python strict_spatial_experiment.py --output results/strict_spatial_new --workers 2
+python report_strict_spatial.py --output results/strict_spatial_new
+python audit_strict_spatial.py --output results/strict_spatial_new
+```
+
+既有结果位于 `results/strict_spatial_25/`。仅重建历史报告或做审计时，恢复该组完整归档后运行 `python report_strict_spatial.py` / `python audit_strict_spatial.py`，不重新运行默认求解命令。
+主指标见[空间稳健性实验报告](results/strict_spatial_25/空间稳健性实验报告.md)、[验证汇总](results/strict_spatial_25/验证汇总.csv)。
+由于原147.393平方公里矩形的随机样本会出现单人直达本校超过10km，本轮改为共同可行窗口，原尺度不可行计数保存在preflight.json；没有删除学生。当前试验固定人数与面积，不用于估计密度临界值。
+
 # 严格线路限制下的混合接送（2026-12-03）
 
 新增 `strict_route_solver.py`、`strict_pickup_experiment.py`、`report_strict_pickup.py`、`test_strict_route.py`。

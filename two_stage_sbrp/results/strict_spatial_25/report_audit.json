@@ -1,0 +1,12 @@
+{
+  "unique_layouts_audited": 181,
+  "vehicle_records": 5111,
+  "student_records": 32218,
+  "max_route_km": 9.975201759580276,
+  "max_route_min": 24.225403519160547,
+  "max_pickup_stops": 3,
+  "max_own_seed_spread_pct": 4.852658686187809,
+  "mean_own_seed_spread_pct": 1.9296780994275433,
+  "exact_student_coverage": true,
+  "hard_constraints_passed": true
+}

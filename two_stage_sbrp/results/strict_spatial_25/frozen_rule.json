@@ -1,0 +1,236 @@
+{
+  "global_rule": {
+    "threshold": 1,
+    "family": null,
+    "populations": 9,
+    "training_scores": [
+      {
+        "threshold": 1,
+        "mean_objective": 4007.3668999173224
+      },
+      {
+        "threshold": 2,
+        "mean_objective": 4007.3668999173224
+      },
+      {
+        "threshold": 3,
+        "mean_objective": 4281.29740888155
+      },
+      {
+        "threshold": 4,
+        "mean_objective": 4760.357165905411
+      },
+      {
+        "threshold": 5,
+        "mean_objective": 5439.432576166679
+      },
+      {
+        "threshold": 6,
+        "mean_objective": 5981.650651768707
+      },
+      {
+        "threshold": 7,
+        "mean_objective": 6393.236849323301
+      },
+      {
+        "threshold": 8,
+        "mean_objective": 6572.9057610023965
+      },
+      {
+        "threshold": 9,
+        "mean_objective": 6710.536346006017
+      },
+      {
+        "threshold": 10,
+        "mean_objective": 6881.456756150179
+      },
+      {
+        "threshold": 11,
+        "mean_objective": 7154.530129703217
+      },
+      {
+        "threshold": 26,
+        "mean_objective": 11913.010911710842
+      }
+    ]
+  },
+  "family_rules": {
+    "uniform": {
+      "threshold": 1,
+      "family": "uniform",
+      "populations": 3,
+      "training_scores": [
+        {
+          "threshold": 1,
+          "mean_objective": 5689.063534156757
+        },
+        {
+          "threshold": 2,
+          "mean_objective": 5689.063534156757
+        },
+        {
+          "threshold": 3,
+          "mean_objective": 6510.244389191212
+        },
+        {
+          "threshold": 4,
+          "mean_objective": 7913.683993187814
+        },
+        {
+          "threshold": 5,
+          "mean_objective": 9751.318003587368
+        },
+        {
+          "threshold": 6,
+          "mean_objective": 11155.187515936772
+        },
+        {
+          "threshold": 7,
+          "mean_objective": 12389.946108600552
+        },
+        {
+          "threshold": 8,
+          "mean_objective": 12652.917632684665
+        },
+        {
+          "threshold": 9,
+          "mean_objective": 12826.738908949517
+        },
+        {
+          "threshold": 10,
+          "mean_objective": 12968.971181110954
+        },
+        {
+          "threshold": 11,
+          "mean_objective": 12968.971181110954
+        },
+        {
+          "threshold": 26,
+          "mean_objective": 12968.971181110954
+        }
+      ]
+    },
+    "clustered": {
+      "threshold": 1,
+      "family": "clustered",
+      "populations": 3,
+      "training_scores": [
+        {
+          "threshold": 1,
+          "mean_objective": 3258.3520659149713
+        },
+        {
+          "threshold": 2,
+          "mean_objective": 3258.3520659149713
+        },
+        {
+          "threshold": 3,
+          "mean_objective": 3258.3520659149713
+        },
+        {
+          "threshold": 4,
+          "mean_objective": 3292.0917329899567
+        },
+        {
+          "threshold": 5,
+          "mean_objective": 3489.770332678865
+        },
+        {
+          "threshold": 6,
+          "mean_objective": 3712.5550471355477
+        },
+        {
+          "threshold": 7,
+          "mean_objective": 3712.5550471355477
+        },
+        {
+          "threshold": 8,
+          "mean_objective": 3809.376782244313
+        },
+        {
+          "threshold": 9,
+          "mean_objective": 4048.447260990324
+        },
+        {
+          "threshold": 10,
+          "mean_objective": 4333.510728466314
+        },
+        {
+          "threshold": 11,
+          "mean_objective": 4968.327387344826
+        },
+        {
+          "threshold": 26,
+          "mean_objective": 11924.650694275651
+        }
+      ]
+    },
+    "ribbon": {
+      "threshold": 1,
+      "family": "ribbon",
+      "populations": 3,
+      "training_scores": [
+        {
+          "threshold": 1,
+          "mean_objective": 3074.68509968024
+        },
+        {
+          "threshold": 2,
+          "mean_objective": 3074.68509968024
+        },
+        {
+          "threshold": 3,
+          "mean_objective": 3075.295771538464
+        },
+        {
+          "threshold": 4,
+          "mean_objective": 3075.295771538464
+        },
+        {
+          "threshold": 5,
+          "mean_objective": 3077.2093922338026
+        },
+        {
+          "threshold": 6,
+          "mean_objective": 3077.2093922338026
+        },
+        {
+          "threshold": 7,
+          "mean_objective": 3077.2093922338026
+        },
+        {
+          "threshold": 8,
+          "mean_objective": 3256.422868078211
+        },
+        {
+          "threshold": 9,
+          "mean_objective": 3256.422868078211
+        },
+        {
+          "threshold": 10,
+          "mean_objective": 3341.888358873268
+        },
+        {
+          "threshold": 11,
+          "mean_objective": 3526.2918206538743
+        },
+        {
+          "threshold": 26,
+          "mean_objective": 10845.410859745916
+        }
+      ]
+    }
+  },
+  "training_labels": [
+    "uniform_4101",
+    "uniform_4102",
+    "uniform_4103",
+    "clustered_4101",
+    "clustered_4102",
+    "clustered_4103",
+    "ribbon_4101",
+    "ribbon_4102",
+    "ribbon_4103"
+  ],
+  "design_sha256": "4625f7bc1c6434fedf88ebe2456b803c64e76094cd0cdf4580b5f8878538ab2e"
+}

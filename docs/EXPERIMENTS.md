@@ -4,6 +4,7 @@
 
 | 项目/实验 | 内容 | 原始文件数 | 可直接浏览的报告 |
 |---|---|---:|---|
+| two_stage_sbrp/strict_spatial_25 | 严格线路约束、三类空间分布、训练冻结人数门槛与独立验证 | 2715 | [实验报告](../two_stage_sbrp/results/strict_spatial_25/空间稳健性实验报告.md)、[验证汇总](../two_stage_sbrp/results/strict_spatial_25/验证汇总.csv) |
 | two_stage_sbrp/address_density | 固定区域的仓库地址密度实验 | 2244 | [仓库地址实验报告](../two_stage_sbrp/results/address_density/仓库地址实验报告.md) |
 | two_stage_sbrp/all_general | 全部普通学生 | 25 | [普通学生运行说明](../two_stage_sbrp/results/all_general/普通学生运行说明.md) |
 | two_stage_sbrp/cluster_threshold_25 | 局部簇人数门槛扫描 | 387 | [聚类服务人数门槛实验报告](../two_stage_sbrp/results/cluster_threshold_25/聚类服务人数门槛实验报告.md) |

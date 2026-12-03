@@ -1,0 +1,15 @@
+{
+  "analysis_source_sha256": {
+    "strict_spatial_experiment.py": "74a6d77e5bac812a67b674eb2a087317ee879d86788a8c5e8e81023bbfa0a56c",
+    "report_strict_spatial.py": "186a07bd2ce8a115256c7a0b94544f05faa3871c6ad2aadc94cdbccb62187aac",
+    "audit_strict_spatial.py": "bb377ebc2c640a6a40f84ef0dfaed5b2a6302a705dea1d87bc8bbbb036a05dc0",
+    "test_strict_spatial.py": "6fcec51b840706cdc8370902200a54961fb72c10d430527f7b16618cb8e1e675"
+  },
+  "experiment_source_hashes": "design.json/code_sha256",
+  "formal_searches": 905,
+  "additional_exact_replay_searches": 1,
+  "unit_tests_passed": 42,
+  "solver_exit_code": 0,
+  "report_exit_code": 0,
+  "external_validation": false
+}

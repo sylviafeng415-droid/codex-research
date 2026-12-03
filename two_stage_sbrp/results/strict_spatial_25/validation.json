@@ -1,0 +1,16 @@
+{
+  "populations": 30,
+  "training_populations": 9,
+  "heldout_populations": 21,
+  "unique_layouts": 181,
+  "new_searches": 905,
+  "searches_audited": 905,
+  "threshold_results": 360,
+  "all_178_served": true,
+  "hard_10km_30min_3_pickups_passed": true,
+  "training_only_rule_selection": true,
+  "spatial_seed_pairing": true,
+  "all_original_school_proportions_preserved": true,
+  "global_optimality_proven": false,
+  "elapsed_s": 177.05113545799395
+}

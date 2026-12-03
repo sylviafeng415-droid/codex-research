@@ -1,12 +1,13 @@
 # 校车选站、混合接送与路径优化实验
 
-本仓库保存本次研究对话中形成的算法代码、输入数据和已运行结果。包含 27 组实验的 36,596 个原始结果文件（约 660 MB），压缩归档约 75 MB；报告、图表、汇总 CSV 和 12 份 Excel 工作簿可直接浏览。
+本仓库保存本次研究对话中形成的算法代码、输入数据和已运行结果。包含 28 组实验的 39,311 个原始结果文件（约 707 MB），压缩归档约 79 MB；报告、图表、汇总 CSV 和 12 份 Excel 工作簿可直接浏览。
 
 这是基于文献思路与现有数据构建的可运行研究实现。部分空间、路网、成本及时间参数为合理假设，不能视为真实道路运行评估或论文数值结果的严格复现。
 
 ## 从哪里开始
 
-- [最新：仅按聚类人数选择接送方式](two_stage_sbrp/results/strict_size_only_25/仅人数门槛实验报告.md)：25 座车，线路≤10 km、≤30 min、最多3个上车站点；学校访问另列。
+- [最新：严格约束下的空间分布稳健性](two_stage_sbrp/results/strict_spatial_25/空间稳健性实验报告.md)：30套样本、905次排线搜索、训练选门槛后验证；[指标汇总](two_stage_sbrp/results/strict_spatial_25/验证汇总.csv)。
+- [仅按聚类人数选择接送方式](two_stage_sbrp/results/strict_size_only_25/仅人数门槛实验报告.md)：25 座车，线路≤10 km、≤30 min、最多3个上车站点；学校访问另列。
 - [两阶段算法与后续实验说明](two_stage_sbrp/README.md)
 - [Li & Chow 混乘算法复现](mixedride_reproduction/README.md) / [复现报告](mixedride_reproduction/复现报告.md)
 - [全部实验索引](docs/EXPERIMENTS.md) / [数据来源与假设](docs/PROVENANCE.md)
@@ -59,3 +60,7 @@ python scripts/restore_results.py --all
 最新版“仅人数规则”取消按平均走行距离选择站点的门槛，但沿用之前的固定候选簇，步行时间仍计入目标；这不等于完全无走行约束地重新聚类。详细指标与限制以各实验报告为准。
 
 上游数据和代码来源：[BUILTNYU/ShoolBusRouting_MixedRide](https://github.com/BUILTNYU/ShoolBusRouting_MixedRide)。未收录用户提供的论文 PDF，未对上游材料另行声明开源许可。
+
+## 后续更新
+
+本对话后续新增的研究实验同步维护代码、输入、完整归档、图表与报告，历史结果按实验目录保留。最新更新记录见[研究日志](docs/RESEARCH_LOG.md)。

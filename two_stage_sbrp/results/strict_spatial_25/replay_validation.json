@@ -1,0 +1,12 @@
+{
+  "source_hashes_match": true,
+  "generated_populations_exact_match": 30,
+  "training_selection_matches": true,
+  "replay_case": "uniform_4104/M01",
+  "replay_seed": 0,
+  "replay_iterations": 5000,
+  "deterministic_fields_exact": true,
+  "objective": 5787.089270600296,
+  "replay_searches": 1,
+  "full_experiment_independent_rerun": false
+}
