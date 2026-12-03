@@ -1,0 +1,61 @@
+# 校车选站、混合接送与路径优化实验
+
+本仓库保存本次研究对话中形成的算法代码、输入数据和已运行结果。包含 27 组实验的 36,596 个原始结果文件（约 660 MB），压缩归档约 75 MB；报告、图表、汇总 CSV 和 12 份 Excel 工作簿可直接浏览。
+
+这是基于文献思路与现有数据构建的可运行研究实现。部分空间、路网、成本及时间参数为合理假设，不能视为真实道路运行评估或论文数值结果的严格复现。
+
+## 从哪里开始
+
+- [最新：仅按聚类人数选择接送方式](two_stage_sbrp/results/strict_size_only_25/仅人数门槛实验报告.md)：25 座车，线路≤10 km、≤30 min、最多3个上车站点；学校访问另列。
+- [两阶段算法与后续实验说明](two_stage_sbrp/README.md)
+- [Li & Chow 混乘算法复现](mixedride_reproduction/README.md) / [复现报告](mixedride_reproduction/复现报告.md)
+- [全部实验索引](docs/EXPERIMENTS.md) / [数据来源与假设](docs/PROVENANCE.md)
+- [Excel 结果工作簿](outputs/) / [完整结果归档清单](archives/manifest.json)
+
+## 安装与运行
+
+在仓库根目录创建虚拟环境，Python 建议使用 3.11 或更新版本。以下命令不依赖 ArcGIS 或 Gurobi。
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r two_stage_sbrp/requirements.txt
+cd two_stage_sbrp
+python -m unittest discover -p 'test*.py'
+python two_stage.py --student-mode all-general --capacity 25 --iterations 10 --seeds 0 --output results/new_demo
+cd ..
+```
+
+混乘 OR-Tools 模型另需安装依赖：
+
+```bash
+python -m pip install -r mixedride_reproduction/requirements-lock.txt
+cd mixedride_reproduction
+python -m unittest -v test_reproduction
+python solve.py --scenario Mixed --seconds 10 --output results/new_demo
+cd ..
+```
+
+依赖版本来自本地实验环境的记录。运行新实验请指定新的输出目录，避免改写历史结果。工作簿生成脚本另需 Node.js 和 `@oai/artifact-tool`（原 Codex 运行环境提供）；Python 算法不依赖该工具，仓库已包含生成好的 XLSX。
+
+## 恢复与校验历史结果
+
+为避免把数万个逐次搜索文件铺入 Git，完整结果按实验存放为 `.tar.xz`。根目录中的摘要文件可直接阅读；需要逐条线路 JSON、学生分配、逐站时刻或重建报告时先恢复对应实验。
+
+```bash
+python scripts/restore_results.py --list
+python scripts/restore_results.py --experiment strict_size_only_25
+python scripts/restore_results.py --all --verify-only
+# 恢复全部约 660 MB 原始结果：
+python scripts/restore_results.py --all
+```
+
+脚本检查归档及每个成员的 SHA-256，不覆盖内容不同的本地文件；可用 `--destination /另一个目录` 指定恢复位置。历史记录中的本机路径按原样保留用于追溯，不应作为其他电脑的输入路径；重新求解使用代码默认相对路径和新的 `--output`。有设计一致性校验的旧实验不应直接沿用原目录继续断点运行。
+
+## 当前研究边界
+
+现有结果反映给定样本、参数和启发式预算下的可行解，未证明全局最优。区域平均密度、局部簇人数、空间分布、步行惩罚及线路硬约束均可能改变服务方式的比较结果；本仓库不主张存在普适人数临界值。
+
+最新版“仅人数规则”取消按平均走行距离选择站点的门槛，但沿用之前的固定候选簇，步行时间仍计入目标；这不等于完全无走行约束地重新聚类。详细指标与限制以各实验报告为准。
+
+上游数据和代码来源：[BUILTNYU/ShoolBusRouting_MixedRide](https://github.com/BUILTNYU/ShoolBusRouting_MixedRide)。未收录用户提供的论文 PDF，未对上游材料另行声明开源许可。
