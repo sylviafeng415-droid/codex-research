@@ -1,0 +1,22 @@
+[
+  "d(a,b)=|x_a-x_b|+|y_a-y_b|",
+  "d(a_i,p^g)\\leq R,\\quad w_i^g=\\frac{d(a_i,p^g)}{60v_i},\\quad i\\in g",
+  "t(a,b)=\\frac{60d(a,b)}{1000V},\\quad V=30",
+  "\\max_{i\\in g}\\eta_i-\\min_{i\\in g}\\eta_i\\leq2R,\\quad \\max_{i\\in g}\\zeta_i-\\min_{i\\in g}\\zeta_i\\leq2R",
+  "W^g=\\min_{p^g}\\sum_{i\\in g}\\frac{d(a_i,p^g)}{60v_i},\\quad d(a_i,p^g)\\leq R",
+  "\\sum_{g\\in\\mathcal{G}(R):i\\in g}z_g=1,\\quad i\\in I,\\quad z_g\\in\\{0,1\\}",
+  "\\min\\sum_{g\\in\\mathcal{G}(R)}(1+\\lambda W^g)z_g,\\quad \\lambda\\in\\{0,0.25\\}",
+  "L_{hr}=\\sum_{(a,b)\\in r}t(a,b)+\\sum_{j\\in r}\\frac{19+2.6q_j}{60}+\\sum_{s\\in r}\\frac{29+1.9m_{shr}}{60}",
+  "b_{ihr}=T_{s(i),hr}-P_{j(i,h),hr},\\quad \\tau_{ihr}=w_{ih}+b_{ihr}",
+  "c_{hr}=F+cD_{hr}+\\beta\\sum_{i\\in I_{hr}}(b_{ihr}+\\omega w_{ih})",
+  "\\min J=\\sum_{h\\in\\mathcal{H}}\\sum_{r\\in\\mathcal{R}_h}c_{hr}y_{hr}",
+  "\\sum_{h\\in\\mathcal{H}}\\xi_h=1",
+  "\\sum_{r\\in\\mathcal{R}_h}A_{jhr}y_{hr}=\\xi_h,\\quad j\\in\\mathcal{J}_h,\\ h\\in\\mathcal{H}",
+  "\\sum_{r\\in\\mathcal{R}_h}y_{hr}\\leq\\bar K\\xi_h,\\quad h\\in\\mathcal{H}",
+  "\\xi_h\\in\\{0,1\\},\\quad y_{hr}\\in\\{0,1\\}",
+  "\\sum_{j\\in r}q_j\\leq Q,\\quad L_{hr}\\leq H,\\quad r\\in\\mathcal{R}_h",
+  "J=C+\\beta\\sum_{i\\in I}(b_i+\\omega w_i),\\quad C=FK+cD",
+  "P_{\\mathrm{accept}}=\\min\\{1,\\exp[-(J^\\prime-J)/T_\\ell]\\}",
+  "T_\\ell=T_0(0.002)^{\\ell/(L-1)},\\quad T_0=\\max\\{1,0.03|J_0|\\}",
+  "\\widehat J(R)=\\min_{\\pi\\in\\mathcal{P}:\\,\\max_i d(a_i,p_i^\\pi)\\leq R}J(\\pi)"
+]

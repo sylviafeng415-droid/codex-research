@@ -1,0 +1,59 @@
+{
+  "schema_version": "review-panel-provenance-input/1.0",
+  "panel_id": "walk-access-20261207-round1",
+  "mode": "reviewer_full",
+  "contract_id": "reviewer/reviewer_full/v2",
+  "contract_sha256": "d958bc2ade7d9d154954c33fd424766697a8b6ef664854800a3106d804ee7e5c",
+  "seats": [
+    {
+      "seat_id": "EIC",
+      "role_id": "eic",
+      "context_id": "/root/review_eic",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": null,
+      "provider": "openai",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R1",
+      "role_id": "methodology",
+      "context_id": "/root/review_methodology",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": null,
+      "provider": "openai",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R2",
+      "role_id": "domain",
+      "context_id": "/root/review_domain",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": null,
+      "provider": "openai",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R3",
+      "role_id": "perspective",
+      "context_id": "/root/review_perspective",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": null,
+      "provider": "openai",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "DA",
+      "role_id": "da",
+      "context_id": "/root/review_da",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": null,
+      "provider": "openai",
+      "human_reviewer_id": null
+    }
+  ]
+}

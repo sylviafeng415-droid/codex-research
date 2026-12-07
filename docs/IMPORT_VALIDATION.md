@@ -44,3 +44,12 @@
 公共候选池20元方案为重新评分选优，不是另做42次20元搜索。只改价对照保持旧路线和学校顺序。部分新5元方案运营成本高于只改价方案，因为目标还包含学生时间。所有最优称谓仅限已搜索候选，没有全局最优保证。完整布局、种子、快照、公共池与逐站日程均保存在manifest新增两个归档内，使用既有restore_results.py恢复。
 
 复现：先恢复walk_radius_unrestricted_178_20261207归档；安装two_stage_sbrp/walk_radius_requirements.txt；运行walk_radius_cost_sensitivity.py --per-km 5 --workers 2，随后report_walk_radius_cost_sensitivity.py --replay及summarize_walk_radius_results.py（指定新source/output）。历史运行保存在独立目录。
+
+
+## 2026-12-07：模型与算法文稿、评审及补充分析
+
+完成走行约束下门到门与集合站混合接送文稿，主结果仍为1748439提交的178人、25座、5元/km九档。新增表只汇总已有1602条逐生记录与公共池JSON，没有新优化或新需求抽样。新增配对分析显示100、150、200m的最大个体增时分别为2.14、17.79、20.29min。
+
+五份模型辅助评审报告均通过ARS契约检查；合成决定为major_revision，贡献比较及价格证据需实质补写。修订已完成，保留首轮意见及未正式复审的状态。尤其修正150m历史22→21不能直接归因降价，公共池20元已为21辆；200m公共池才为21→20。Word/PDF13页已逐页核对中文、20个原生公式、12张表与图，未运行原生Microsoft Word。
+
+资料入口为papers/walk_access_20261207；交付件在outputs/walk_access_manuscript_20261207。只上传自撰稿件、代码、报告与统计，不上传参考论文全文、页图或本机字体资产。历史实验与归档未修改。

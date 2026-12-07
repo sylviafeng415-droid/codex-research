@@ -86,3 +86,13 @@ python report_walk_radius_unrestricted.py --output results/walk_radius_new --rep
 
 
 
+
+
+## 2026-12-07：走行约束混合接送研究文稿
+
+- [修订稿正文](papers/walk_access_20261207/考虑走行距离约束的通学公交混合接送优化_修订稿.md)
+- [可编辑Word](outputs/walk_access_manuscript_20261207/考虑走行距离约束的通学公交混合接送优化_修订稿.docx)
+- [PDF](outputs/walk_access_manuscript_20261207/考虑走行距离约束的通学公交混合接送优化_修订稿.pdf)
+- [评审信](papers/walk_access_20261207/review/作者评审信.md)、[逐项修订记录](papers/walk_access_20261207/review/修订落实记录.md)、[复现命令](papers/walk_access_20261207/REPRODUCE.md)
+
+最新5元/km实验的方法及结果文稿，20个原生可编辑公式、12张表、1图、13页。五个分离上下文的模型角色先承诺再评阅，首轮大修；据其意见补充最近研究比较、同池价格对照与逐生负担。不是外部人类评审或正式复审接受，不宣称特定期刊投稿就绪。

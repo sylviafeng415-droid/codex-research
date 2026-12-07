@@ -1,0 +1,38 @@
+{
+  "original_sha256": "ef4577d81b315a399aa859373ac28cff5bd8c69b1c3c4add04d22debcc3a24b6",
+  "revised_sha256": "3505bad76e82af7f2e011e647c87d4fd17247c31fab065b2afa4f50a4e926104",
+  "source_student_csv_sha256": "52348cdb647fe30165503ebb8c6f724cf5f412ea04286486c0b0829b003bbbd1",
+  "body_chinese_characters": 8313,
+  "price_interpretation_corrected": true,
+  "paired_student_statistics": [
+    {
+      "cap_m": 100,
+      "n": 178,
+      "median_delta_min": 0.0,
+      "p95_delta_min": 1.258756847864756,
+      "max_delta_min": 2.143565060841503,
+      "over3": 0,
+      "over5": 0
+    },
+    {
+      "cap_m": 150,
+      "n": 178,
+      "median_delta_min": 0.450377237494044,
+      "p95_delta_min": 5.401881849505875,
+      "max_delta_min": 17.793821299384994,
+      "over3": 39,
+      "over5": 13
+    },
+    {
+      "cap_m": 200,
+      "n": 178,
+      "median_delta_min": 0.7336844383099885,
+      "p95_delta_min": 10.411812638438436,
+      "max_delta_min": 20.28862162592219,
+      "over3": 51,
+      "over5": 25
+    }
+  ],
+  "no_new_optimization": true,
+  "author_authority": "确认以上评审配置，继续进行评审，并根据评审意见完善文稿，最后给出Word和PDF文档。"
+}

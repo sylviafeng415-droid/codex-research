@@ -1,0 +1,76 @@
+{
+  "axes": {
+    "blind_to_peer_outputs": true,
+    "fresh_context": true,
+    "human_distinct": false,
+    "model_family_distinct": "unknown",
+    "provider_distinct": false,
+    "role_separated": true
+  },
+  "contract_id": "reviewer/reviewer_full/v2",
+  "contract_sha256": "d958bc2ade7d9d154954c33fd424766697a8b6ef664854800a3106d804ee7e5c",
+  "correlated_error_disclosure": {
+    "reason": "model_family_unknown",
+    "required": true,
+    "text": "Model-family provenance is incomplete; cross-family separation is unknown, so correlated-error risk cannot be ruled out."
+  },
+  "execution_topology_sha256": "3aab99c8e715ced40168df9101cf2c1b4fd5c1160c6bad02018060145f08756b",
+  "fresh_context_scope": "within_panel_attempt_only",
+  "independence_claim": "not_computed_from_personas",
+  "mode": "reviewer_full",
+  "normalized_manifest_sha256": "61163beb0611df508be7fce7e1550f0988347b878d8b4546ea05b65f7ca0cbe0",
+  "panel_id": "walk-access-20261207-round1",
+  "schema_version": "review-panel-provenance/1.0",
+  "seats": [
+    {
+      "actor_type": "model",
+      "context_id": "/root/review_eic",
+      "human_reviewer_id": null,
+      "model_family": null,
+      "peer_outputs_visible": false,
+      "provider": "openai",
+      "role_id": "eic",
+      "seat_id": "EIC"
+    },
+    {
+      "actor_type": "model",
+      "context_id": "/root/review_methodology",
+      "human_reviewer_id": null,
+      "model_family": null,
+      "peer_outputs_visible": false,
+      "provider": "openai",
+      "role_id": "methodology",
+      "seat_id": "R1"
+    },
+    {
+      "actor_type": "model",
+      "context_id": "/root/review_domain",
+      "human_reviewer_id": null,
+      "model_family": null,
+      "peer_outputs_visible": false,
+      "provider": "openai",
+      "role_id": "domain",
+      "seat_id": "R2"
+    },
+    {
+      "actor_type": "model",
+      "context_id": "/root/review_perspective",
+      "human_reviewer_id": null,
+      "model_family": null,
+      "peer_outputs_visible": false,
+      "provider": "openai",
+      "role_id": "perspective",
+      "seat_id": "R3"
+    },
+    {
+      "actor_type": "model",
+      "context_id": "/root/review_da",
+      "human_reviewer_id": null,
+      "model_family": null,
+      "peer_outputs_visible": false,
+      "provider": "openai",
+      "role_id": "da",
+      "seat_id": "DA"
+    }
+  ]
+}

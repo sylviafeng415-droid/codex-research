@@ -1,0 +1,237 @@
+{
+  "checker": "ars-acronym-check/1.0",
+  "input": "outputs/walk_access_manuscript_20261207/考虑走行距离约束的通学公交混合接送优化_修订稿.md",
+  "input_sha256": "3505bad76e82af7f2e011e647c87d4fd17247c31fab065b2afa4f50a4e926104",
+  "status": "partial",
+  "allowlist": {
+    "default": 29,
+    "user": []
+  },
+  "coverage": {
+    "body": "checked",
+    "abstract_en": "not_in_input",
+    "abstract_zh": "checked"
+  },
+  "scope_lines": {
+    "body": [
+      [
+        2,
+        2
+      ],
+      [
+        10,
+        28
+      ],
+      [
+        30,
+        30
+      ],
+      [
+        32,
+        47
+      ],
+      [
+        49,
+        75
+      ],
+      [
+        77,
+        105
+      ],
+      [
+        107,
+        119
+      ],
+      [
+        121,
+        171
+      ],
+      [
+        173,
+        173
+      ],
+      [
+        175,
+        181
+      ],
+      [
+        183,
+        189
+      ],
+      [
+        191,
+        218
+      ],
+      [
+        220,
+        243
+      ],
+      [
+        245,
+        249
+      ],
+      [
+        251,
+        251
+      ],
+      [
+        253,
+        270
+      ],
+      [
+        272,
+        310
+      ],
+      [
+        312,
+        346
+      ],
+      [
+        348,
+        384
+      ],
+      [
+        386,
+        390
+      ],
+      [
+        392,
+        396
+      ],
+      [
+        398,
+        410
+      ],
+      [
+        412,
+        417
+      ],
+      [
+        419,
+        426
+      ]
+    ],
+    "abstract_zh": [
+      [
+        4,
+        8
+      ]
+    ]
+  },
+  "unread_sections": [],
+  "coverage_limits": [],
+  "findings": [
+    {
+      "scope": "body",
+      "line": 248,
+      "rule": "undefined",
+      "acronym": "HiGHS",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 399,
+      "rule": "undefined",
+      "acronym": "CHOW",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 399,
+      "rule": "undefined",
+      "acronym": "LI",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 401,
+      "rule": "undefined",
+      "acronym": "DB",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 401,
+      "rule": "undefined",
+      "acronym": "OL",
+      "expansion": null,
+      "occurrences": 2
+    },
+    {
+      "scope": "body",
+      "line": 403,
+      "rule": "undefined",
+      "acronym": "ACCESS",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 403,
+      "rule": "undefined",
+      "acronym": "IEEE",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 403,
+      "rule": "undefined",
+      "acronym": "JIN",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 403,
+      "rule": "undefined",
+      "acronym": "REN",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 403,
+      "rule": "undefined",
+      "acronym": "WU",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 405,
+      "rule": "undefined",
+      "acronym": "LEWIS",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 405,
+      "rule": "undefined",
+      "acronym": "SN",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 409,
+      "rule": "undefined",
+      "acronym": "CP",
+      "expansion": null,
+      "occurrences": 1
+    },
+    {
+      "scope": "body",
+      "line": 413,
+      "rule": "undefined",
+      "acronym": "SHA",
+      "expansion": null,
+      "occurrences": 1
+    }
+  ]
+}

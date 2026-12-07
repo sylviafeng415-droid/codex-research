@@ -1,0 +1,6 @@
+{
+  "cards_confirmed": true,
+  "user_words": "确认以上评审配置，继续进行评审，并根据评审意见完善文稿，最后给出Word和PDF文档。",
+  "review_then_revise_then_format": true,
+  "manuscript_v1_sha256": "ef4577d81b315a399aa859373ac28cff5bd8c69b1c3c4add04d22debcc3a24b6"
+}
