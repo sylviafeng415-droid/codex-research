@@ -1,0 +1,38 @@
+[
+  {
+    "cap_m": 100,
+    "legacy_collection_stops": 0,
+    "legacy_home_pickups": 178,
+    "eligible_pairs": 11,
+    "constructive_disjoint_pairs": 11,
+    "constructive_home_pickups": 156,
+    "constructive_total_pickups": 167,
+    "same_3_clustering_seeds": true,
+    "individually_infeasible_pickups": [],
+    "full_route_feasibility_witness_passed": true
+  },
+  {
+    "cap_m": 150,
+    "legacy_collection_stops": 3,
+    "legacy_home_pickups": 172,
+    "eligible_pairs": 26,
+    "constructive_disjoint_pairs": 25,
+    "constructive_home_pickups": 128,
+    "constructive_total_pickups": 153,
+    "same_3_clustering_seeds": true,
+    "individually_infeasible_pickups": [],
+    "full_route_feasibility_witness_passed": true
+  },
+  {
+    "cap_m": 200,
+    "legacy_collection_stops": 4,
+    "legacy_home_pickups": 170,
+    "eligible_pairs": 55,
+    "constructive_disjoint_pairs": 37,
+    "constructive_home_pickups": 104,
+    "constructive_total_pickups": 141,
+    "same_3_clustering_seeds": true,
+    "individually_infeasible_pickups": [],
+    "full_route_feasibility_witness_passed": true
+  }
+]

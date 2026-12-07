@@ -519,6 +519,17 @@
       "files": 95,
       "uncompressed_bytes": 2126370,
       "parts": []
+    },
+    {
+      "experiment": "short_walk_diagnosis_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/short_walk_diagnosis_20261207",
+      "archive": "archives/two_stage_sbrp__short_walk_diagnosis_20261207.tar.xz",
+      "sha256": "d95d2dbedea92c9ea64343a755dc8f31f463987aa2c831d0160d398f8fb29135",
+      "bytes": 16480,
+      "files": 7,
+      "uncompressed_bytes": 326015,
+      "parts": []
     }
   ]
 }

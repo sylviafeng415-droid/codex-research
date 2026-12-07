@@ -1,0 +1,4 @@
+﻿cap_m,legacy_collection_stops,legacy_home_pickups,eligible_pairs,constructive_disjoint_pairs,constructive_home_pickups,constructive_total_pickups,same_3_clustering_seeds,individually_infeasible_pickups,full_route_feasibility_witness_passed
+100,0,178,11,11,156,167,True,[],True
+150,3,172,26,25,128,153,True,[],True
+200,4,170,55,37,104,141,True,[],True
