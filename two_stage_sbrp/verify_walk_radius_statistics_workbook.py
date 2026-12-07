@@ -33,7 +33,9 @@ def main():
             font_id=len(fonts);fonts.append(new_font);fonts.set('count',str(len(fonts)))
             new_xf=copy.deepcopy(old_xf);new_xf.set('fontId',str(font_id));new_xf.set('applyFont','1')
             cell.set('s',str(len(xfs)));xfs.append(new_xf);xfs.set('count',str(len(xfs)))
-        target='https://github.com/sylviafeng415-droid/codex-research/blob/'+data['source_commit']+'/two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/'+quote(filename)
+        source_ref=data.get('source_ref') or data.get('source_commit') or 'main'
+        source_path=data.get('source_repository_path','two_stage_sbrp/results/walk_radius_unrestricted_178_20261207')
+        target='https://github.com/sylviafeng415-droid/codex-research/blob/'+source_ref+'/'+source_path+'/'+quote(filename)
         rel_name=f'xl/worksheets/_rels/sheet{number}.xml.rels'
         rels=ET.fromstring(files[rel_name]) if rel_name in files else ET.Element('{'+PNS+'}Relationships')
         for e in list(rels):

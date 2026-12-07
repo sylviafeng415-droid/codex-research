@@ -561,6 +561,26 @@
       "bytes": 122320,
       "files": 10,
       "uncompressed_bytes": 1185791
+    },
+    {
+      "experiment": "walk_radius_cost5_178_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_radius_cost5_178_20261207",
+      "archive": "archives/two_stage_sbrp__walk_radius_cost5_178_20261207.tar.xz",
+      "sha256": "aecb9f32bc5fd421f686491693a7ec0883d1156a68f92e72eeb31f8642eb312f",
+      "bytes": 815308,
+      "files": 336,
+      "uncompressed_bytes": 8660765
+    },
+    {
+      "experiment": "walk_radius_cost5_statistics_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_radius_cost5_statistics_20261207",
+      "archive": "archives/two_stage_sbrp__walk_radius_cost5_statistics_20261207.tar.xz",
+      "sha256": "32457ee562d65c07145d8336d1957f4442b1789cb7ed0f4ce1cf23a28dd48415",
+      "bytes": 125568,
+      "files": 9,
+      "uncompressed_bytes": 1183019
     }
   ]
 }

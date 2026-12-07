@@ -33,8 +33,11 @@ def travel_stats(rows):
         出行标准差_min=statistics.pstdev(r['通勤_min'] for r in rows))
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source',type=Path,default=DEFAULT_SOURCE);p.add_argument('--output',type=Path,default=DEFAULT_OUT);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source',type=Path,default=DEFAULT_SOURCE);p.add_argument('--output',type=Path,default=DEFAULT_OUT)
+    p.add_argument('--source-ref',default='eee92eb97aee01b498104eae07d1c999a02036b9');a=p.parse_args()
     a.output.mkdir(parents=True,exist_ok=True)
+    design=json.loads((a.source/'design.json').read_text())
+    cost_parameters=design['cost_parameters'];fixed_cost=cost_parameters['fixed_per_bus_trip'];per_km=cost_parameters['variable_per_km']
     student_numeric=['走行上限_m','上车点','上车点人数','走行距离_m','走行_min','乘车_min','通勤_min']
     pupils=read_csv(a.source/'学生走行与乘车.csv',student_numeric,['选中布局','学生编号','线路','学校'])
     for row in pupils:
@@ -65,7 +68,7 @@ def main():
         total_cost=sum(r['运营成本_元'] for r in v);km=sum(r['行驶距离_km'] for r in v)
         assert len(collect)==prior['collection_students'] and len(door)==prior['home_pickups']
         assert abs(total_cost-prior['operator_cost'])<1e-6 and abs(km-prior['fleet_distance_km'])<1e-6
-        assert abs(total_cost-100*len(v)-20*km)<1e-6
+        assert abs(total_cost-fixed_cost*len(v)-per_km*km)<1e-6
         stats=travel_stats(s)
         assert abs(stats['平均出行_min']-prior['mean_commute_min'])<1e-8 and abs(stats['最大出行_min']-prior['max_individual_commute_min'])<1e-8
         summaries.append(dict(走行上限_m=cap,学生总数=178,门到门人数=len(door),集合站人数=len(collect),集合站人数占比=len(collect)/178,
@@ -85,7 +88,7 @@ def main():
         ('门到门人数','所分配上车点服务人数为1的学生数。'),
         ('集合站人数','所分配上车点服务人数不少于2的学生数；走行距离为0也可能属于集合站。'),
         ('平均每车成本','方案总运营成本÷实际投入车辆数。单程早高峰车次口径，不是全天成本或178辆车队上限的平均。'),
-        ('成本归属','同一辆车可以同时接送到户与集合学生。费用按完整方案/实际车辆统计，不无依据地分摊到两种接送方式。'),
+        ('成本归属',f'固定成本{fixed_cost:g}元/车次，里程成本{per_km:g}元/km。同一车可同时接送到户与集合学生，费用按完整方案/实际车辆统计，不无依据地分摊到上车方式。'),
         ('走行距离','每人住宅到所分配站点的曼哈顿距离，单位米；总体平均含零走行学生。'),
         ('乘车时间','本人上车站到达至本校下客服务结束，含上下客及车内停站服务，单位分钟。'),
         ('出行时间','个人走行分钟＋个人乘车含服务分钟。最大出行取逐人合计的最大值，不把最大走行和最大乘车直接相加。'),
@@ -94,17 +97,18 @@ def main():
         ('P95与标准差','P95采用线性插值分位数，标准差采用总体标准差；本轮单一合成样本，不作统计显著性推断。'),
         ('空分组','0米方案没有集合站学生；其组内平均和最大值不适用，CSV为空，工作簿显示n.a.。'),
         ('数据更新','工作簿统计公式可对保存的明细重算。改变规划参数或走行上限后，需重新运行路径规划，不能只修改表格标签。'),
-        ('来源','GitHub提交eee92eb97aee01b498104eae07d1c999a02036b9，walk_radius_unrestricted_178_20261207逐生/逐车记录。')
+        ('来源',f'GitHub引用{a.source_ref}，{a.source.name}逐生/逐车记录。具体输入SHA-256保存在验证记录中。')
     ]
     for name,rows in [('方案分析汇总',summaries),('接送方式分组统计',groups),('学生分析明细',pupils)]:
         csv_write(a.output/(name+'.csv'),rows)
     hashes={name:hashlib.sha256((a.source/name).read_bytes()).hexdigest() for name in ['学生走行与乘车.csv','逐车运行参数.csv','summary.json']}
     payload=dict(summary=summaries,groups=groups,students=pupils,vehicles=vehicles,definitions=[dict(指标=k,统计口径=v) for k,v in definitions],
-                 source_commit='eee92eb97aee01b498104eae07d1c999a02036b9',source_sha256=hashes)
+                 source_ref=a.source_ref,source_commit=a.source_ref if len(a.source_ref)==40 else None,
+                 source_repository_path='two_stage_sbrp/results/'+a.source.name,cost_parameters=cost_parameters,source_sha256=hashes)
     (a.output/'workbook_data.json').write_text(json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False)+'\n')
     validation=dict(scenarios=9,students_per_scenario=178,student_records=len(pupils),vehicle_records=len(vehicles),groups=len(groups),
         unique_ids_and_coverage_passed=True,door_plus_collection_equals_178=True,vehicle_cost_reconciliation_passed=True,
-        maximum_commute_computed_per_student=True,no_rerouting_performed=True,input_sha256=hashes)
+        maximum_commute_computed_per_student=True,no_rerouting_performed=True,cost_parameters=cost_parameters,input_sha256=hashes)
     (a.output/'statistics_validation.json').write_text(json.dumps(validation,indent=2)+'\n')
     lines=['# 走行上限方案的分析指标汇总','','本表直接核对既有逐生与逐车记录，没有重新排线。','',
         '| 上限m | 门到门人数 | 集合站人数 | 车辆 | 运营成本 | 平均每车成本 | 平均走行m | 最大走行m | 平均出行min | 最大出行min |',

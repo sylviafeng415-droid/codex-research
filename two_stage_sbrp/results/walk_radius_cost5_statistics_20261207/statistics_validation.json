@@ -1,0 +1,23 @@
+{
+  "scenarios": 9,
+  "students_per_scenario": 178,
+  "student_records": 1602,
+  "vehicle_records": 164,
+  "groups": 18,
+  "unique_ids_and_coverage_passed": true,
+  "door_plus_collection_equals_178": true,
+  "vehicle_cost_reconciliation_passed": true,
+  "maximum_commute_computed_per_student": true,
+  "no_rerouting_performed": true,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 5.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 178
+  },
+  "input_sha256": {
+    "\u5b66\u751f\u8d70\u884c\u4e0e\u4e58\u8f66.csv": "48739d10b8264cf3d166f00fd4403316b72a47b164dcc23ecdd6939284ad16a7",
+    "\u9010\u8f66\u8fd0\u884c\u53c2\u6570.csv": "efa340c7e0541bbffc2e9321b10b5957af154818c3b5768f95c1fbc995edfb13",
+    "summary.json": "616628830cf423873b766d760fbcfe456279f38c7bdd3777d4c5eff74bab89f3"
+  }
+}

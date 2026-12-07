@@ -1,0 +1,72 @@
+{
+  "L000": {
+    "instance.json": "98b01ad798184e827de12e928ce075820a98e01e55a421de9616e7f4bafc1fc2",
+    "own_candidate_pool.json": "4244edae5dd859c59345ae537212eda2803f152e9d5e3d9d8a65188d7b6d27ce",
+    "selected/plan.json": "209101021424d5f936e29f8a28ff305729fd7d0116d51235358b7d57bf636627"
+  },
+  "L001": {
+    "instance.json": "525e1215fe3f4185867a996b6ce067ca1108fc365cf675396731fc8689bb088d",
+    "own_candidate_pool.json": "e091b11b10be32be66a99224eb4adc85bb406e30ecd03f7797892e148219f2b3",
+    "selected/plan.json": "13e07fb5cd3f260609fa05059bb37c457d01b5ec36d07da0de90c720b92ba750"
+  },
+  "L002": {
+    "instance.json": "455ea73f231eeb6cda7b1069abe59cf1d785ff7de8b0d5a54dadd69702564c6c",
+    "own_candidate_pool.json": "20f59509050ead653eb07a46130b6eaec882766c0399bd28c800a7182db22c9f",
+    "selected/plan.json": "1b34c1431a172702808b365017fa8f3714d9f2fe9a3763fd51270cb0b46b6cad"
+  },
+  "L003": {
+    "instance.json": "58b8a0ddc346a05ae3aa193f8607ae51028b5155155bfbd3fbae18738c730836",
+    "own_candidate_pool.json": "26dce13bd24d689f32a517c7946a0ee42b20d4fe683cf667b96c437413e3a0e2",
+    "selected/plan.json": "9b4f344f0c88a9682808c385623956633ca53f2a94e980ea04b27e1edfbca850"
+  },
+  "L004": {
+    "instance.json": "be35e8ba38cb4e9d5bd7302bec4affa8d72ee6d029e425f5f7ad8c91beb84e13",
+    "own_candidate_pool.json": "a9a74fa090e837fb04e6c3a82ddf2c8f433d0cbfab8179fb72e4d735fd259590",
+    "selected/plan.json": "bb3efcf96e9fc7047a1c0790cd9f4bdfc1ef30d9446fff2d913512bd22f04cb2"
+  },
+  "L005": {
+    "instance.json": "24d80d582b88d08e84107bd1c00a22ca4c6c70975b1649aa2150aff606f33683",
+    "own_candidate_pool.json": "d657c7ff3a893f8b1ee4003294559deaa0df5bd9ce12dc07cef4a05b960e0183",
+    "selected/plan.json": "b5fdcb78d4826d6ba1d93409b3c9b442daa091dd8d4eb9f1a7e320b293972417"
+  },
+  "L006": {
+    "instance.json": "303547590a7207e9aedd18a085b3b0d6899b0950a1e191d245a8a3ff91ce3dd0",
+    "own_candidate_pool.json": "7cdc60626d0e5172b5aedba30e8281cde4ef50f9209a171d7b080eb243198436",
+    "selected/plan.json": "9d6da3a30ddb7b9d2150277459b421e4677db65e6c4dd08c52dc16eebc3ad8bc"
+  },
+  "L007": {
+    "instance.json": "161ce2db4e5ce44526542b565a371a36bb17a0dd6fe1450da77e238db0ad6387",
+    "own_candidate_pool.json": "649a0c853824528f9a8784d7e05f49d161990418b5f5654d4691fd5596eed018",
+    "selected/plan.json": "6ee6f2a2db2ff04b274ae8f6d42134c291cd8cbe2b3741d84157c5680d10dbe7"
+  },
+  "L008": {
+    "instance.json": "a8fea3470dda5d536883654a99e1549123e8c248a218ddb37524167e0a406719",
+    "own_candidate_pool.json": "91184333ee9cdf5f87a2225eac7536aca93afc2f6f934e037baf2f830959d49a",
+    "selected/plan.json": "01e1e080b67295a622c53494ab0e7a7cd8219edae29c32843c7bb036508fb20d"
+  },
+  "L009": {
+    "instance.json": "0f7fde68accd714eee1556895cf168911ecbd01a62cacf8cd4726845f0f22736",
+    "own_candidate_pool.json": "49bbbe684328abe2f8a7ac1ca920ad41ff3e93525a4978bf74a3affc81578d9a",
+    "selected/plan.json": "eee51b395b20c3300a718f4e32b58a6d9b0b141824b67636bad2b1f85636ca77"
+  },
+  "L010": {
+    "instance.json": "059b8dbe02a23166f92e92680a27f5b2c72f2d1ec840ecd2a106f5a71a5fc0ed",
+    "own_candidate_pool.json": "f67321e715aea8cf7f78834dbef7eb182f2fd9c0d0b24365d622a590752145d4",
+    "selected/plan.json": "66ce05827b01bf6bd24391fa6f96e93f660d6ac9a1d9a56ed28ab22f24f2222c"
+  },
+  "L011": {
+    "instance.json": "bf53126d0b41281a555d0c7e5f1f3a0afb35fa0f4d4ace63eb57c777bed4af6e",
+    "own_candidate_pool.json": "126a3b7ab6a3e3dcbf79bf11d8a7ce0fc67cfdfe1c75b749171e2360aa97f16e",
+    "selected/plan.json": "081e5b4e0b323101ce2b98652a6bb0562a3736cf63b4dd5678406acb85a4fd9a"
+  },
+  "L012": {
+    "instance.json": "0d4f1b68ec7dd3d06197415065b0f795a66432bbd0b804b47c706b8684b43047",
+    "own_candidate_pool.json": "c76dca61d708abd108914ab00d319c6d5e4fcf37d294b2dbb7061d62f6f5c91d",
+    "selected/plan.json": "5d22af8f5a3750baad720d51c47155a559d4e5067fcc6c30c891af2f7550b54f"
+  },
+  "L013": {
+    "instance.json": "7d676bf59ef41d2d48cf921c89b16a341cd5c3b98bb760e81c2538747b50a7b9",
+    "own_candidate_pool.json": "aecd4c0a85bac3aff99e641e9da7aec6a805415c6289746e396f0d826f2af83c",
+    "selected/plan.json": "194f8e8dec29dc83700f8243ed62ecd000819c1ee5a79adaf1d59f7fcc0ec098"
+  }
+}

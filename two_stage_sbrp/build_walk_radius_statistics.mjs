@@ -5,6 +5,7 @@ import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
 const here=path.dirname(fileURLToPath(import.meta.url));
 const input=process.argv[2]||path.join(here,'results/walk_radius_statistics_20261207/workbook_data.json');
 const out=process.argv[3]||path.resolve(here,'../outputs/walk_radius_statistics_20261207');
+const filename=process.argv[4]||'走行上限_接送与运营统计.xlsx';
 await fs.mkdir(out,{recursive:true});
 const data=JSON.parse(await fs.readFile(input,'utf8'));
 const wb=Workbook.create(),font='Helvetica Neue';
@@ -48,7 +49,7 @@ for(let r=8;r<=pupils.end;r++){
  pupils.sh.getRange('O'+r).formulas=[['=L'+r+'-INDEX($L$8:$L$185,MATCH(D'+r+',$D$8:$D$185,0))']];
 }
 const sum=base('方案汇总','各走行上限的接送与运营统计','L',30);
-sum.getRange('B5').values=[['178名学生']];sum.getRange('D5').values=[['25座车辆']];sum.getRange('F5').values=[['线路≤30分钟']];sum.getRange('I5').values=[['费用为假定元']];
+sum.getRange('B5').values=[['178名学生']];sum.getRange('D5').values=[['25座车辆']];sum.getRange('F5').values=[['线路≤30分钟']];sum.getRange('I5').values=[['里程'+(data.cost_parameters?.variable_per_km??20)+'元/km']];
 for(const [r,label]of [[6,'接送人数与运营成本'],[18,'走行与学生出行时间']]){
  sum.getRange('B'+r+':L'+r).format.fill='#E7EEF3';sum.getRange('B'+r).values=[[label]];sum.getRange('B'+r).format.font.bold=true;
 }
@@ -103,10 +104,10 @@ for(let i=0;i<data.summary.length;i++){
 }
 const costCol=col(vehicles.keys.indexOf('运营成本_元')+2),cell=vehicles.sh.getRange(costCol+'8'),saved=cell.values[0][0];
 cell.values=[[saved+100]];const changed=sum.getRange('I8:J8').values[0];
-if(Math.abs(changed[0]-data.summary[0]['运营成本_假定元']-100)>1e-6||Math.abs(changed[1]-(data.summary[0]['运营成本_假定元']+100)/23)>1e-6)throw Error('Cost driver did not update');
+if(Math.abs(changed[0]-data.summary[0]['运营成本_假定元']-100)>1e-6||Math.abs(changed[1]-(data.summary[0]['运营成本_假定元']+100)/data.summary[0]['实际用车数'])>1e-6)throw Error('Cost driver did not update');
 cell.values=[[saved]];wb.recalculate();
 console.log((await wb.inspect({kind:'match',searchTerm:'#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!|#SPILL!|#CALC!',options:{useRegex:true,maxResults:10},maxChars:1000})).ndjson);
-const output=await SpreadsheetFile.exportXlsx(wb);await output.save(path.join(out,'走行上限_接送与运营统计.xlsx'));
+const output=await SpreadsheetFile.exportXlsx(wb);await output.save(path.join(out,filename));
 for(const [sheetName,range]of [['方案汇总','B2:L30'],['接送方式分组','B2:L25'],['学生明细','B2:O17'],['车辆明细','B2:Q17'],['指标口径','B2:C21']]){
  const png=await wb.render({sheetName,range,scale:1.3,format:'png'});await fs.writeFile(path.join(out,sheetName+'_预览.png'),new Uint8Array(await png.arrayBuffer()));
 }

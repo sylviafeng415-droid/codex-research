@@ -61,3 +61,19 @@
 - [统计口径与说明](../two_stage_sbrp/results/walk_radius_statistics_20261207/分析指标说明.md)
 
 直接对eee92eb保存的1602条学生、166条车辆记录汇总，没有重新优化。每档门到门人数加集合站人数为178。总出行为逐生走行加乘车含服务，最大值按逐生合计取最大。0米方案的集合站分组无学生，均值/最大值不适用。
+
+
+## 2026-12-07：里程成本由20降为5元/km
+
+固定100元/车次、25座、30分钟线路上限、β=0.5及走行权重1不变。使用同一178人和14种物理布局，3种子×5000步共42次重新优化；取消长度和站数限制的设定继续保留。成本为100K+5D，目标另加0.5倍学生总出行分钟。原20元结果未覆盖。
+
+九档结果各178人，共1602条学生及164条车辆记录通过独立核算；指定200米布局seed0重放确定性字段完全一致，23项测试通过。工作簿180个总体值、162个分组值、1602条方式与时间差核对通过，公式、样式、XML顺序无误。未启动原生Excel。
+
+[结果报告](../two_stage_sbrp/results/walk_radius_cost5_178_20261207/里程成本5元实验报告.md)；
+[新旧价格对照](../two_stage_sbrp/results/walk_radius_cost5_178_20261207/price_comparison.csv)；
+[逐生汇总](../two_stage_sbrp/results/walk_radius_cost5_statistics_20261207/学生分析明细.csv)；
+[Excel](../outputs/walk_radius_cost5_statistics_20261207/里程成本5元_走行上限接送与运营统计.xlsx)。
+
+公共候选池20元方案为重新评分选优，不是另做42次20元搜索。只改价对照保持旧路线和学校顺序。部分新5元方案运营成本高于只改价方案，因为目标还包含学生时间。所有最优称谓仅限已搜索候选，没有全局最优保证。完整布局、种子、快照、公共池与逐站日程均保存在manifest新增两个归档内，使用既有restore_results.py恢复。
+
+复现：先恢复walk_radius_unrestricted_178_20261207归档；安装two_stage_sbrp/walk_radius_requirements.txt；运行walk_radius_cost_sensitivity.py --per-km 5 --workers 2，随后report_walk_radius_cost_sensitivity.py --replay及summarize_walk_radius_results.py（指定新source/output）。历史运行保存在独立目录。

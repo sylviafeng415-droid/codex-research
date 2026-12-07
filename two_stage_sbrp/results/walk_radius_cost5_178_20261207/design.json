@@ -1,0 +1,101 @@
+{
+  "experiment": "walk_radius_cost5_178_20261207",
+  "date": "2026-12-07",
+  "students": 178,
+  "capacity": 25,
+  "distance_caps_m": [
+    0,
+    100,
+    150,
+    200,
+    250,
+    300,
+    400,
+    500,
+    600
+  ],
+  "partition_penalties": [
+    0.0,
+    0.25
+  ],
+  "solver_seeds": [
+    0,
+    1,
+    2
+  ],
+  "iterations": 5000,
+  "beta": 0.5,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 5.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 178
+  },
+  "route_limits": {
+    "distance_km": null,
+    "duration_min": 30.0,
+    "pickup_stops": null
+  },
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "input_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "prior_sha256": "8ac5dd94bc5229afd4dfc879993bbbf9c7f99e32371819e17e296d715b8360c0",
+  "prior_commit": "064150326f16eabf1cc93f23fb20390347d13365",
+  "prior_archive_sha256": "adf23687a809392d446a3204a95ec7f8fa744111d062b31ce93d852d824a44ff",
+  "population": "original repository 178 addresses, all ordinary, no resampling or spatial rescaling",
+  "walk_definition": "individual L1 home-to-assigned-pickup distance in metres; hard bound, not mean or Euclidean radius",
+  "station_generation": "reuse all 14 original physical layouts and their unchanged walk limits; no new siting",
+  "selector": "minimum audited joint objective from all layouts whose actual maximum walk is <= cap; includes door and tighter-cap layouts",
+  "objective": "100*K+5*D_km+0.5*sum(ride_minutes_including_service+walk_minutes)",
+  "time_definition": "first pickup arrival to final school service completion; driving plus all pickup/drop service; no depot legs",
+  "baseline_inclusion": "prior selected feasible layouts/routes retained; mapped and split-repaired as warm starts; no old distance or count constraint applied",
+  "safety_scope": "distance-only proxy; no sidewalk/crossing/traffic or legal-stop safety verification; caps are scenarios, not safety standards",
+  "optimality": "partition MILP receipts only certify their first-stage candidate problem; continuous-site routing and overall J remain heuristic",
+  "limitations": [
+    "single synthetic-address dataset, no heldouts or universal walking threshold inference",
+    "no real road geometry or actual campus positions",
+    "one LP-optimal-walk location per group, not all positions jointly optimized with routes",
+    "extra search and candidate sharing confound attributing differences solely to constraint removal"
+  ],
+  "versions": {
+    "python": "3.11.15",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "networkx": "3.4.2"
+  },
+  "code_sha256": {
+    "walk_radius_cost_sensitivity.py": "2cce6a5ff7426b57114d87ff5460aa13f6f9b1ab5b2519bbbfdf9c381a039ebe",
+    "walk_radius_unrestricted_experiment.py": "4de7d7c704641e4fa111774c3aa0ba4f813436ff4845ed79d491e51588f0ef11",
+    "time_only_route_solver.py": "553108cd79b87bc786fdcd6c6ffe5d75c06cc8d4dfd911077cd86839af84b245",
+    "cost_time_solver.py": "6a61a80bb0db5d188411a004a2ec90611372fec8d6a3c0a41736eb8d014c72c8",
+    "cost_time_experiment.py": "9d5399b4eafe9d7e427290c823933e513640a0ea0fc633384dfd50d7c1e108b7",
+    "two_stage.py": "b944a4538730852f14cbd434a72b661e15a9897e86e9e0505dcf976741a70312",
+    "cluster_threshold_experiment.py": "ad26709d51390aa677d964a581fbbf823acf75ae995df96e179e794b91ea8877"
+  },
+  "source_experiment": "walk_radius_unrestricted_178_20261207",
+  "source_design_sha256": "705f3545bee76ec2d5405a5311c603127fc88ddd38260e92dc600f2ccbd1972e",
+  "source_commit": "dd692457de05a7697fc5fec7d154ee6e967915b3",
+  "change": "variable_per_km only; no new individual time-loss or fairness constraint",
+  "comparison": "same old/new route candidate union rescored at20 and5; historical20 also retained separately"
+}

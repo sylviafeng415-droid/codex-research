@@ -1,0 +1,72 @@
+[
+  {
+    "layout": "L000",
+    "shared_candidates": 162,
+    "rejected_transfers": 0
+  },
+  {
+    "layout": "L001",
+    "shared_candidates": 137,
+    "rejected_transfers": 30
+  },
+  {
+    "layout": "L002",
+    "shared_candidates": 65,
+    "rejected_transfers": 108
+  },
+  {
+    "layout": "L003",
+    "shared_candidates": 49,
+    "rejected_transfers": 127
+  },
+  {
+    "layout": "L004",
+    "shared_candidates": 19,
+    "rejected_transfers": 166
+  },
+  {
+    "layout": "L005",
+    "shared_candidates": 17,
+    "rejected_transfers": 170
+  },
+  {
+    "layout": "L006",
+    "shared_candidates": 88,
+    "rejected_transfers": 83
+  },
+  {
+    "layout": "L007",
+    "shared_candidates": 85,
+    "rejected_transfers": 86
+  },
+  {
+    "layout": "L008",
+    "shared_candidates": 21,
+    "rejected_transfers": 166
+  },
+  {
+    "layout": "L009",
+    "shared_candidates": 77,
+    "rejected_transfers": 92
+  },
+  {
+    "layout": "L010",
+    "shared_candidates": 13,
+    "rejected_transfers": 174
+  },
+  {
+    "layout": "L011",
+    "shared_candidates": 73,
+    "rejected_transfers": 96
+  },
+  {
+    "layout": "L012",
+    "shared_candidates": 14,
+    "rejected_transfers": 173
+  },
+  {
+    "layout": "L013",
+    "shared_candidates": 26,
+    "rejected_transfers": 161
+  }
+]

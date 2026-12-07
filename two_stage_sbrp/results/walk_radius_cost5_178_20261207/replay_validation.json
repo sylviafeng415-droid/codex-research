@@ -1,0 +1,7 @@
+{
+  "layout": "L003",
+  "seed": 0,
+  "deterministic_fields_exact": true,
+  "formal_runs_replayed": 1,
+  "full_study_rerun": false
+}

@@ -1,0 +1,80 @@
+{
+  "scenarios": [
+    {
+      "cap_m": 0,
+      "students": 178,
+      "max_walk_m": 0.0,
+      "max_route_min": 29.92643788413882,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 100,
+      "students": 178,
+      "max_walk_m": 100.00000000000006,
+      "max_route_min": 29.92643788413882,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 150,
+      "students": 178,
+      "max_walk_m": 150.0,
+      "max_route_min": 29.809040955875346,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 200,
+      "students": 178,
+      "max_walk_m": 200.00000000000023,
+      "max_route_min": 29.67397330163162,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 250,
+      "students": 178,
+      "max_walk_m": 250.00000000000023,
+      "max_route_min": 29.984003039276576,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 300,
+      "students": 178,
+      "max_walk_m": 300.0000000000002,
+      "max_route_min": 29.835077406999062,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 400,
+      "students": 178,
+      "max_walk_m": 400.0000000000002,
+      "max_route_min": 29.986343024173035,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 500,
+      "students": 178,
+      "max_walk_m": 500.00000000000045,
+      "max_route_min": 28.825359219257514,
+      "cost_reconciled": true
+    },
+    {
+      "cap_m": 600,
+      "students": 178,
+      "max_walk_m": 600.0000000000007,
+      "max_route_min": 29.71524665320735,
+      "cost_reconciled": true
+    }
+  ],
+  "vehicle_records": 164,
+  "student_records": 1602,
+  "all_178_preserved": true,
+  "individual_walk_limits_passed": true,
+  "cost_formula": "100K+5D",
+  "source_code_hashes_match": true,
+  "replay": {
+    "layout": "L003",
+    "seed": 0,
+    "deterministic_fields_exact": true,
+    "formal_runs_replayed": 1,
+    "full_study_rerun": false
+  }
+}

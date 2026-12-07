@@ -1,0 +1,48 @@
+{
+  "checks": [
+    {
+      "cap": 0,
+      "passed": true
+    },
+    {
+      "cap": 100,
+      "passed": true
+    },
+    {
+      "cap": 150,
+      "passed": true
+    },
+    {
+      "cap": 200,
+      "passed": true
+    },
+    {
+      "cap": 250,
+      "passed": true
+    },
+    {
+      "cap": 300,
+      "passed": true
+    },
+    {
+      "cap": 400,
+      "passed": true
+    },
+    {
+      "cap": 500,
+      "passed": true
+    },
+    {
+      "cap": 600,
+      "passed": true
+    }
+  ],
+  "source_cost_change_and_restore_passed": true,
+  "sheets": [
+    "方案汇总",
+    "接送方式分组",
+    "学生明细",
+    "车辆明细",
+    "指标口径"
+  ]
+}

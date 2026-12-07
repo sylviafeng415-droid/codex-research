@@ -1,0 +1,17 @@
+{
+  "students": 178,
+  "scenarios": 9,
+  "unique_layouts": 14,
+  "new_searches": 42,
+  "all_formal_search_finals_audited": true,
+  "all_selected_layouts_audited_at_both_prices": true,
+  "physical_layouts_and_other_parameters_unchanged": true,
+  "individual_walk_limits_passed": true,
+  "capacity25_and_duration30_passed": true,
+  "no_distance_or_stop_count_limits": true,
+  "source_20_records_not_overwritten": true,
+  "common_candidate_pool_used_for_20_vs_5": true,
+  "no_known_repriced_plan_discarded": true,
+  "global_joint_optimality_proven": false,
+  "elapsed_s": 30.254025540984003
+}
