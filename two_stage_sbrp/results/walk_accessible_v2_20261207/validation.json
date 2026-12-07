@@ -1,0 +1,10 @@
+{
+  "students_per_layout": 178,
+  "all_caps_and_routes_independently_audited": true,
+  "searches": 30,
+  "new_layouts": 10,
+  "tests_passed": 19,
+  "global_joint_optimality_proven": false,
+  "selected_schedules_reaudited": true,
+  "all_single_pupil_pickups_at_home": true
+}

@@ -530,6 +530,17 @@
       "files": 7,
       "uncompressed_bytes": 326015,
       "parts": []
+    },
+    {
+      "experiment": "walk_accessible_v2_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_accessible_v2_20261207",
+      "archive": "archives/two_stage_sbrp__walk_accessible_v2_20261207.tar.xz",
+      "sha256": "adf23687a809392d446a3204a95ec7f8fa744111d062b31ce93d852d824a44ff",
+      "bytes": 422740,
+      "files": 305,
+      "uncompressed_bytes": 6647728,
+      "parts": []
     }
   ]
 }

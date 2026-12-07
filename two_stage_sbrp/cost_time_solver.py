@@ -158,8 +158,11 @@ class CostTimeProblem:
 OPERATORS=['reverse','intra','relocate','swap','split','merge','cross','repair']
 
 
-def search(problem,beta,seed=0,iterations=5000):
-    rng=np.random.default_rng(seed);routes=problem.start(rng,beta);score=problem.score(routes,beta)
+def search(problem,beta,seed=0,iterations=5000,initial_routes=None):
+    rng=np.random.default_rng(seed)
+    routes=canonical(initial_routes) if initial_routes is not None else problem.start(rng,beta)
+    if not problem.feasible(routes):raise ValueError('Infeasible initial routing')
+    score=problem.score(routes,beta)
     initial=score.copy();best_routes=routes;best=score.copy();history=[];snapshots={routes};accepted={o:0 for o in OPERATORS};attempted={o:0 for o in OPERATORS}
     temperature=max(1.,abs(score['objective'])*.03);started=time.monotonic()
     probabilities=np.array([.22,.12,.17,.14,.09,.09,.14,.03])
