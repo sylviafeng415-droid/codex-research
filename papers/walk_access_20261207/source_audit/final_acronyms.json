@@ -1,11 +1,23 @@
 {
   "checker": "ars-acronym-check/1.0",
   "input": "outputs/walk_access_manuscript_20261207/考虑走行距离约束的通学公交混合接送优化_修订稿.md",
-  "input_sha256": "3505bad76e82af7f2e011e647c87d4fd17247c31fab065b2afa4f50a4e926104",
+  "input_sha256": "8612a3bbf9913544c501a500fdac0457c553a0314a3786dd54f1a4f880e2dcac",
   "status": "partial",
   "allowlist": {
     "default": 29,
-    "user": []
+    "user": [
+      "CP",
+      "CSV",
+      "DB",
+      "DBSCAN",
+      "DOI",
+      "HiGHS",
+      "JSON",
+      "LP",
+      "MILP",
+      "OL",
+      "SHA"
+    ]
   },
   "coverage": {
     "body": "checked",
@@ -88,27 +100,23 @@
       ],
       [
         348,
-        384
+        352
       ],
       [
-        386,
-        390
+        354,
+        358
       ],
       [
-        392,
-        396
+        360,
+        372
       ],
       [
-        398,
-        410
+        374,
+        379
       ],
       [
-        412,
-        417
-      ],
-      [
-        419,
-        426
+        381,
+        388
       ]
     ],
     "abstract_zh": [
@@ -123,15 +131,7 @@
   "findings": [
     {
       "scope": "body",
-      "line": 248,
-      "rule": "undefined",
-      "acronym": "HiGHS",
-      "expansion": null,
-      "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 399,
+      "line": 361,
       "rule": "undefined",
       "acronym": "CHOW",
       "expansion": null,
@@ -139,7 +139,7 @@
     },
     {
       "scope": "body",
-      "line": 399,
+      "line": 361,
       "rule": "undefined",
       "acronym": "LI",
       "expansion": null,
@@ -147,23 +147,7 @@
     },
     {
       "scope": "body",
-      "line": 401,
-      "rule": "undefined",
-      "acronym": "DB",
-      "expansion": null,
-      "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 401,
-      "rule": "undefined",
-      "acronym": "OL",
-      "expansion": null,
-      "occurrences": 2
-    },
-    {
-      "scope": "body",
-      "line": 403,
+      "line": 365,
       "rule": "undefined",
       "acronym": "ACCESS",
       "expansion": null,
@@ -171,7 +155,7 @@
     },
     {
       "scope": "body",
-      "line": 403,
+      "line": 365,
       "rule": "undefined",
       "acronym": "IEEE",
       "expansion": null,
@@ -179,7 +163,7 @@
     },
     {
       "scope": "body",
-      "line": 403,
+      "line": 365,
       "rule": "undefined",
       "acronym": "JIN",
       "expansion": null,
@@ -187,7 +171,7 @@
     },
     {
       "scope": "body",
-      "line": 403,
+      "line": 365,
       "rule": "undefined",
       "acronym": "REN",
       "expansion": null,
@@ -195,7 +179,7 @@
     },
     {
       "scope": "body",
-      "line": 403,
+      "line": 365,
       "rule": "undefined",
       "acronym": "WU",
       "expansion": null,
@@ -203,7 +187,7 @@
     },
     {
       "scope": "body",
-      "line": 405,
+      "line": 367,
       "rule": "undefined",
       "acronym": "LEWIS",
       "expansion": null,
@@ -211,25 +195,9 @@
     },
     {
       "scope": "body",
-      "line": 405,
+      "line": 367,
       "rule": "undefined",
       "acronym": "SN",
-      "expansion": null,
-      "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 409,
-      "rule": "undefined",
-      "acronym": "CP",
-      "expansion": null,
-      "occurrences": 1
-    },
-    {
-      "scope": "body",
-      "line": 413,
-      "rule": "undefined",
-      "acronym": "SHA",
       "expansion": null,
       "occurrences": 1
     }

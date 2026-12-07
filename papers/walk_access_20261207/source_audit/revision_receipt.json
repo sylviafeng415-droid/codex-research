@@ -1,8 +1,8 @@
 {
   "original_sha256": "ef4577d81b315a399aa859373ac28cff5bd8c69b1c3c4add04d22debcc3a24b6",
-  "revised_sha256": "3505bad76e82af7f2e011e647c87d4fd17247c31fab065b2afa4f50a4e926104",
+  "revised_sha256": "8612a3bbf9913544c501a500fdac0457c553a0314a3786dd54f1a4f880e2dcac",
   "source_student_csv_sha256": "52348cdb647fe30165503ebb8c6f724cf5f412ea04286486c0b0829b003bbbd1",
-  "body_chinese_characters": 8313,
+  "body_chinese_characters": 7720,
   "price_interpretation_corrected": true,
   "paired_student_statistics": [
     {

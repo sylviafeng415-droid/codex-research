@@ -99,9 +99,20 @@ s+='''\n\n### 附录A.1 重优化与统计命令
 
 报告命令和统计命令详见随稿复现文件REPRODUCE.md。保存结果时校验输入哈希及费用系数，不以目录标签代替数值核对。本文新增表9—10仅对归档逐生记录汇总，表12仅重排公共池对照；本次文稿修订未额外运行路径优化或生成新需求样本。
 '''
+# Author-requested scoped edit: Chinese Figure 1 and fixed 5 yuan/km results only.
+s=s[:s.index('### 3.4 车辆可变成本变化的影响')]+s[s.index('### 3.5 可行性与证据边界'):]
+s=s.replace('### 3.5 可行性与证据边界','### 3.4 可行性与证据边界')
+s=s.replace('完整候选池价格重评和逐生配对统计','固定费用参数下的候选方案评价和逐生配对统计')
+s=s.replace('同时保留历史20元方案和搜索快照，将其按5元/km重新评分，并与新价格下的贪婪初始化比较。','同时保留历史可行方案和搜索快照作为热启动，统一按本研究5元/km参数评分，并与贪婪初始化方案比较。')
+s=s.replace('学校访问顺序在每次价格评价时重新枚举。新5元和公共池20元方案使用相同的候选上车路径集合，以便区分单纯改价、追加搜索和价格权重变化；公共池20元只重新评分选优，没有再进行42次20元搜索。','学校访问顺序在每次方案评价时重新枚举；所有候选方案统一按5元/km及既定学生时间权重评分，选取布局内目标值最小的可行方案。')
+s=s.replace('在相同公共池分别按5元和20元/km评分；保留只改价对照','按5元/km及既定时间权重评分，选取布局内最优可行方案')
+s=s.replace('；20元/km为历史敏感性对照','')
+s=s.replace('图1 不同走行上限下的运营成本与全体学生平均时间。','图1 可变成本为5元/km时，不同走行上限下的运营成本与全体学生平均时间。')
+s=s.replace('，表12仅重排公共池对照','')
+assert '20元' not in s and '20→5' not in s and '表11' not in s and '表12' not in s
 out=O/'考虑走行距离约束的通学公交混合接送优化_修订稿.md';out.write_text(s)
 (O/'supplement').mkdir(exist_ok=True)
-for filename,rs in [('paired_student_deltas.csv',paired),('pickup_group_deltas.csv',groups),('common_pool_price_comparison.csv',common)]:
+for filename,rs in [('paired_student_deltas.csv',paired),('pickup_group_deltas.csv',groups),('cost5_scenario_summary.csv',json.loads((R/'summary.json').read_text()))]:
  with (O/'supplement'/filename).open('w',encoding='utf-8-sig',newline='') as f:
   w=csv.DictWriter(f,fieldnames=list(rs[0]));w.writeheader();w.writerows(rs)
 log=dict(original_sha256=hashlib.sha256(original.encode()).hexdigest(),revised_sha256=hashlib.sha256(s.encode()).hexdigest(),source_student_csv_sha256=hashlib.sha256(raw.read_bytes()).hexdigest(),body_chinese_characters=len(re.findall(r'[\u4e00-\u9fff]',s[s.index('## 0 引言'):s.index('## 参考文献')])),price_interpretation_corrected=True,paired_student_statistics=paired,no_new_optimization=True,author_authority='确认以上评审配置，继续进行评审，并根据评审意见完善文稿，最后给出Word和PDF文档。')

@@ -1,25 +1,30 @@
 {
-  "pages": 13,
+  "pages": 12,
   "all_pages_visually_inspected": true,
   "native_editable_equations": 20,
-  "native_tables": 12,
+  "native_tables": 10,
   "figures": 1,
   "chinese_text_extraction_verified": true,
   "blank_pages": false,
   "formula_clipping_observed": false,
   "table_clipping_observed": false,
   "cjk_font": "STSong with local Fontconfig resolution",
-  "manuscript_sha256": "3505bad76e82af7f2e011e647c87d4fd17247c31fab065b2afa4f50a4e926104",
+  "manuscript_sha256": "8612a3bbf9913544c501a500fdac0457c553a0314a3786dd54f1a4f880e2dcac",
   "outputs": {
     "考虑走行距离约束的通学公交混合接送优化_修订稿.pdf": {
-      "bytes": 1042049,
-      "sha256": "5a09f7b482c562dd4c4e8d4b1e2bfee51a9fd0116acb3ec976c7ea58b6508736"
+      "bytes": 951936,
+      "sha256": "504485195fe373a06eca20b052d4c9e92e1add95c6662a445afe9be99151c4c0"
     },
     "考虑走行距离约束的通学公交混合接送优化_修订稿.docx": {
-      "bytes": 196295,
-      "sha256": "28b0aaa4aa2a1e09ec0dd5ce2e911e541a42089f43449d29d95b94b76dcc791b"
+      "bytes": 188337,
+      "sha256": "86a91999a395842f501c056c81acbd3c721b2a6a89217c91419f6a40dd130f0b"
     }
   },
   "review": "five separate-context model seats; first-round major_revision; revised version not formally re-reviewed",
-  "native_microsoft_word_not_launched": true
+  "native_microsoft_word_not_launched": true,
+  "figure_labels": "Chinese",
+  "cost_scenarios_reported": [
+    5
+  ],
+  "author_requested_scope": "Chinese Figure 1; fixed 5 yuan/km results only"
 }
