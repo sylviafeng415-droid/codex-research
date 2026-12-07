@@ -55,3 +55,10 @@ python report_strict_spatial.py --output results/strict_spatial_new
 补正恢复脚本将parts=[]视为空分片的兼容问题：空数组表示未分片文件，现按直接归档读取。新增测试覆盖此情形及坏分片哈希。
 
 [完整报告](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/走行距离上限实验报告.md) · [参数表](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/运行结果汇总.csv)
+
+
+## 2026-12-07：补充人数、成本和完整出行时间统计
+
+对原九档结果进行逐生、逐车核对，新增方案汇总、接送方式分组统计、每生相对门到门的出行时间差，以及五页Excel工作簿。平均每车成本为总成本除实际用车，不除以178辆上限；费用仍为假定单程早高峰车次。
+
+Excel公式从保存的逐生/逐车明细计算主要结果，核验180个总体值、162个分组值及1602人的方式和配对时间，原始输入哈希保持一致。

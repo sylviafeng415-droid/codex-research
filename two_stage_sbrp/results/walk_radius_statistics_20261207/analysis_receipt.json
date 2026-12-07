@@ -1,0 +1,15 @@
+{
+  "type": "statistics-only; no rerouting",
+  "source_commit": "eee92eb97aee01b498104eae07d1c999a02036b9",
+  "scenario_records": 9,
+  "group_records": 18,
+  "student_records": 1602,
+  "vehicle_records": 166,
+  "headline_values_reconciled": 180,
+  "group_values_reconciled": 162,
+  "code_sha256": {
+    "summarize_walk_radius_results.py": "72425e867e1cd636efa948363759e882026c0c11ae5b2f7a9bd406c9b9783048",
+    "build_walk_radius_statistics.mjs": "c63bee66f098136d13c5d4b1eadcc716081a0406558220932c60a30c1032a7c2",
+    "verify_walk_radius_statistics_workbook.py": "8ac926e0090140a8dc2220dc446fe6190d2cc59afafbd68fc5acf5ed298d29ee"
+  }
+}

@@ -551,6 +551,16 @@
       "bytes": 1049624,
       "files": 442,
       "uncompressed_bytes": 9855119
+    },
+    {
+      "experiment": "walk_radius_statistics_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_radius_statistics_20261207",
+      "archive": "archives/two_stage_sbrp__walk_radius_statistics_20261207.tar.xz",
+      "sha256": "14cbc187b2e9140972049827d5236de154e3bdd96cfda3521c5745eed470c106",
+      "bytes": 122320,
+      "files": 10,
+      "uncompressed_bytes": 1185791
     }
   ]
 }

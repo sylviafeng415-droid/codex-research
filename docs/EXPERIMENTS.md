@@ -50,3 +50,14 @@
 - [逐车运行参数](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/逐车运行参数.csv)
 - [逐生走行与乘车](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/学生走行与乘车.csv)
 - 完整归档442个文件；取消10km和所有站数限制，保留25座/30min。9档、14种布局、42次新搜索。
+
+
+## 2026-12-07：九档走行上限的后续分析指标
+
+- [Excel统计工作簿](../outputs/walk_radius_statistics_20261207/走行上限_接送与运营统计.xlsx)
+- [方案汇总CSV](../two_stage_sbrp/results/walk_radius_statistics_20261207/方案分析汇总.csv)
+- [按接送方式分组](../two_stage_sbrp/results/walk_radius_statistics_20261207/接送方式分组统计.csv)
+- [逐生分析明细](../two_stage_sbrp/results/walk_radius_statistics_20261207/学生分析明细.csv)
+- [统计口径与说明](../two_stage_sbrp/results/walk_radius_statistics_20261207/分析指标说明.md)
+
+直接对eee92eb保存的1602条学生、166条车辆记录汇总，没有重新优化。每档门到门人数加集合站人数为178。总出行为逐生走行加乘车含服务，最大值按逐生合计取最大。0米方案的集合站分组无学生，均值/最大值不适用。

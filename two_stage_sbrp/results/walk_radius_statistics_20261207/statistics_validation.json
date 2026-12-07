@@ -1,0 +1,17 @@
+{
+  "scenarios": 9,
+  "students_per_scenario": 178,
+  "student_records": 1602,
+  "vehicle_records": 166,
+  "groups": 18,
+  "unique_ids_and_coverage_passed": true,
+  "door_plus_collection_equals_178": true,
+  "vehicle_cost_reconciliation_passed": true,
+  "maximum_commute_computed_per_student": true,
+  "no_rerouting_performed": true,
+  "input_sha256": {
+    "\u5b66\u751f\u8d70\u884c\u4e0e\u4e58\u8f66.csv": "84a1b69928265c42ddd5b0ac83074cb46953f1c1dd1dd397d7a2c0675de0fd58",
+    "\u9010\u8f66\u8fd0\u884c\u53c2\u6570.csv": "8ad12cca77b395d4956a52b70ba0645864269566d6c59065e11109687df8f841",
+    "summary.json": "4f8bce1a0324d4416b87df97ce3ffd618bda2bcd4d3f439e234664e0331d3857"
+  }
+}
