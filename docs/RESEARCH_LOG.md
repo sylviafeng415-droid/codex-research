@@ -23,3 +23,9 @@ python audit_strict_spatial.py
 python strict_spatial_experiment.py --output results/strict_spatial_new --workers 2
 python report_strict_spatial.py --output results/strict_spatial_new
 ```
+
+## 2026-12-07：逐人走行距离上限，3站只计聚类集合站
+
+按用户新增规则重跑原始178名普通学生，住宅到户点不计入每线3站上限，所有物理停靠仍计服务时间与里程。100m布局退化为全到户；150/200m仅少量聚类，300/600m集合程度增加。18次5000步排线搜索，逐人距离及所有种子/最终线路独立核验，8项测试通过。兼容线路共享避免等价布局的编号差异。非全局最优、无真实道路安全核验，不据此推荐安全阈值。
+
+[报告](../two_stage_sbrp/results/walk_distance_clusteronly_178_20261207/走行距离实验报告.md)

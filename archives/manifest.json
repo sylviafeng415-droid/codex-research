@@ -1,6 +1,6 @@
 {
   "format": "tar.xz",
-  "generated": "2026-12-03",
+  "generated": "2026-12-07",
   "entries": [
     {
       "experiment": "address_density",
@@ -497,6 +497,28 @@
           "sha256": "f7a054b0f82a8b93c83c87419573d8b144a2a52fdae4312f169b96334dcafea1"
         }
       ]
+    },
+    {
+      "experiment": "walk_distance_178_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_distance_178_20261207",
+      "archive": "archives/two_stage_sbrp__walk_distance_178_20261207.tar.xz",
+      "sha256": "d3c98474b96608ce02b7e5948257b25b5cc03300928513fd0f34169724b65fd8",
+      "bytes": 29212,
+      "files": 14,
+      "uncompressed_bytes": 328068,
+      "parts": []
+    },
+    {
+      "experiment": "walk_distance_clusteronly_178_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_distance_clusteronly_178_20261207",
+      "archive": "archives/two_stage_sbrp__walk_distance_clusteronly_178_20261207.tar.xz",
+      "sha256": "44286d2a5ed198e8f48ffbcadc26ac9fc738cd59728708f368d4583883db7f32",
+      "bytes": 239872,
+      "files": 95,
+      "uncompressed_bytes": 2126370,
+      "parts": []
     }
   ]
 }

@@ -1,0 +1,10 @@
+{
+  "all_178_served": true,
+  "individual_caps_checked": true,
+  "all_seed_and_selected_routes_audited": true,
+  "cluster_only_limit_checked": true,
+  "route_distance_and_duration_checked": true,
+  "searches": 18,
+  "tests_passed": 8,
+  "global_optimality_proven": false
+}

@@ -1,0 +1,63 @@
+{
+  "distance_caps_m": [
+    0,
+    100,
+    150,
+    200,
+    300,
+    600
+  ],
+  "clustering_seeds": [
+    0,
+    1,
+    2
+  ],
+  "solver_seeds": [
+    0,
+    1,
+    2
+  ],
+  "iterations": 5000,
+  "beta": 0.5,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 20.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 178
+  },
+  "route_limits": {
+    "distance_km": 10.0,
+    "duration_min": 30.0,
+    "pickup_stops": 3
+  },
+  "selection": "for each cap: minimum stops, then walking sum, then clustering seed; best audited routing seed",
+  "input_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "distance": "individual local Manhattan distance, not radius or mean; no real road safety audit",
+  "purpose": "descriptive sensitivity on the original 178 synthetic addresses; no heldout or universal threshold claim",
+  "stop_count_rule": "Only collection stops with >=2 pupils count toward 3; single pupil clusters are residential; all physical pickups count toward travel and service time",
+  "selection_final": "best hard-feasible plan from compatible mapped seed snapshot pools; no objective penalties",
+  "legacy_stops_field": "stops and pickup_points count all physical pickups; cluster_stops alone is station count"
+}

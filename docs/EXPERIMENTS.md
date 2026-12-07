@@ -34,3 +34,7 @@
 | mixedride_reproduction/repeat_b | repeat_b | 5 | [目录](../mixedride_reproduction/results/repeat_b/) |
 
 逐车参数一般包含实际用车、线路里程、行驶/服务时间、人数与装载率；学生表包含车内时间及步行时间。各轮口径有所不同，请结合对应报告解释，避免跨轮直接比较。
+
+## 2026-12-07 新增
+
+[逐人走行距离与仅聚类站计数实验](../two_stage_sbrp/results/walk_distance_clusteronly_178_20261207/走行距离实验报告.md)：178人，0/100/150/200/300/600m，18次搜索；到户点不计3站上限，仍计服务、里程和时间。旧口径中断记录另行归档，不参与比较。
