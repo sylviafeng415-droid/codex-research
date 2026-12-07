@@ -31,9 +31,17 @@ def box(tag,nodes):
 def mathml(node):
  tag=node.tag.rsplit('}',1)[-1];ch=list(node)
  if tag in ['math','mrow','mstyle']:
+  if node.attrib.get('mathvariant') in ['bold','bold-italic']:
+   for descendant in node.iter():
+    if descendant.tag.rsplit('}',1)[-1]=='mi':descendant.set('mathvariant',node.attrib['mathvariant'])
   return [part for child in ch for part in mathml(child)]
  if tag in ['mi','mn','mo','mtext']:
-  return [run(node.text or '',tag in ['mn','mo','mtext'] or len(node.text or '')>1)]
+  r=run(node.text or '',tag in ['mn','mo','mtext'] or len(node.text or '')>1)
+  if node.attrib.get('mathvariant') in ['bold','bold-italic']:
+   pr=r.find(qn('m:rPr'))
+   if pr is None:pr=el('rPr');r.insert(0,pr)
+   pr.append(el('sty','b'))
+  return [r]
  if tag=='mspace':return [run('\u2003' if node.attrib.get('width')=='1em' else '\u2009',True)]
  if tag=='mfrac':return [box('f',[box('num',mathml(ch[0])),box('den',mathml(ch[1]))])]
  if tag in ['msub','msup','msubsup']:
@@ -59,6 +67,15 @@ def font(runobj,size=None,bold=None):
  if size:runobj.font.size=Pt(size)
  if bold is not None:runobj.bold=bold
 
+def add_inline(p,text,size=9.5,bold=False):
+ for part in re.split(r'(\$[^$]+\$)',text):
+  if part.startswith('$') and part.endswith('$'):
+   omath=el('oMath')
+   for node in mathml(ET.fromstring(convert(part[1:-1]))):omath.append(node)
+   p._p.append(omath)
+  else:
+   font(p.add_run(part),size,bold)
+
 def make_table(doc,rows):
  t=doc.add_table(rows=1,cols=len(rows[0]));t.alignment=WD_TABLE_ALIGNMENT.CENTER;t.autofit=False
  n=len(rows[0]);width=6.57
@@ -79,7 +96,7 @@ def make_table(doc,rows):
    p.alignment=WD_ALIGN_PARAGRAPH.LEFT if n<=3 else WD_ALIGN_PARAGRAPH.CENTER
    for lineix,line in enumerate(text.split('<br>')):
     if lineix:p.add_run().add_break()
-    rr=p.add_run(line);font(rr,9.5,ix==0)
+    add_inline(p,line,9.5,ix==0)
    tcpr=cell._tc.get_or_add_tcPr()
    borders=OxmlElement('w:tcBorders')
    for edge in ['top','left','bottom','right']:
@@ -153,7 +170,9 @@ def main():
   else:
    p=doc.add_paragraph()
    # Preserve reference numbering style of the supplied Chinese journal example.
-   for part in re.split(r'(\[[1-6](?:-[1-6])?\])',line):
+   for part in re.split(r'(\[[1-6](?:-[1-6])?\]|\$[^$]+\$)',line):
+    if part.startswith('$') and part.endswith('$'):
+     add_inline(p,part,11);continue
     rr=p.add_run(part);font(rr)
     if re.fullmatch(r'\[[1-6](?:-[1-6])?\]',part) and not line.startswith(part):rr.font.superscript=True;rr.font.size=Pt(8)
    if not line.startswith('[') and not line.startswith('关键词'):p.paragraph_format.first_line_indent=Cm(.74)
@@ -162,8 +181,8 @@ def main():
  from zipfile import ZipFile
  with ZipFile(out) as z:
   x=z.read('word/document.xml').decode()
-  assert x.count('<m:oMath>')==equations
+  assert x.count('<m:oMath>')>=equations
   assert '$$' not in x and '@@' not in x
- (O/'source_audit/docx_structure.json').write_text(json.dumps(dict(source=str(inp),output=str(out),equations=equations,tables=tables,images=images,native_math=True),ensure_ascii=False,indent=2)+'\n')
+ (O/'source_audit/docx_structure.json').write_text(json.dumps(dict(source=str(inp),output=str(out),equations=equations,inline_math=x.count('<m:oMath>')-equations,tables=tables,images=images,native_math=True),ensure_ascii=False,indent=2)+'\n')
  print(out)
 if __name__=='__main__':main()

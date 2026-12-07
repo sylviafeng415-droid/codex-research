@@ -110,7 +110,10 @@ s=s.replace('；20元/km为历史敏感性对照','')
 s=s.replace('图1 不同走行上限下的运营成本与全体学生平均时间。','图1 可变成本为5元/km时，不同走行上限下的运营成本与全体学生平均时间。')
 s=s.replace('，表12仅重排公共池对照','')
 assert '20元' not in s and '20→5' not in s and '表11' not in s and '表12' not in s
+from unify_symbols import apply as unify_symbols
+s=unify_symbols(s)
 out=O/'考虑走行距离约束的通学公交混合接送优化_修订稿.md';out.write_text(s)
+(O/'equations.json').write_text(json.dumps([m.group(1).split(r'\qquad (')[0] for m in re.finditer(r'\$\$\s*\n(.*?)\n\$\$',s,re.S)],ensure_ascii=False,indent=2)+'\n')
 (O/'supplement').mkdir(exist_ok=True)
 for filename,rs in [('paired_student_deltas.csv',paired),('pickup_group_deltas.csv',groups),('cost5_scenario_summary.csv',json.loads((R/'summary.json').read_text()))]:
  with (O/'supplement'/filename).open('w',encoding='utf-8-sig',newline='') as f:
