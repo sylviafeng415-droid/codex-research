@@ -1,10 +1,12 @@
 # 校车选站、混合接送与路径优化实验
 
-本仓库保存本次研究对话中形成的算法代码、输入数据和已运行结果。包含 28 组实验的 39,311 个原始结果文件（约 707 MB），压缩归档约 79 MB；报告、图表、汇总 CSV 和 12 份 Excel 工作簿可直接浏览。
+本仓库保存本次研究对话中形成的算法代码、输入数据和已运行结果。包含 33 组实验的 40,174 个原始结果文件（约 726 MB），压缩归档约 81 MB；报告、图表、汇总 CSV 和 12 份 Excel 工作簿可直接浏览。
 
 这是基于文献思路与现有数据构建的可运行研究实现。部分空间、路网、成本及时间参数为合理假设，不能视为真实道路运行评估或论文数值结果的严格复现。
 
 ## 从哪里开始
+
+- [最新2026-12-07：个人走行上限，取消线路长度与站数限制](two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/走行距离上限实验报告.md)：原178人、25座、保留30分钟，比较0/100/150/200/250/300/400/500/600米。[运行指标](two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/运行结果汇总.csv)。
 
 - [最新：严格约束下的空间分布稳健性](two_stage_sbrp/results/strict_spatial_25/空间稳健性实验报告.md)：30套样本、905次排线搜索、训练选门槛后验证；[指标汇总](two_stage_sbrp/results/strict_spatial_25/验证汇总.csv)。
 - [仅按聚类人数选择接送方式](two_stage_sbrp/results/strict_size_only_25/仅人数门槛实验报告.md)：25 座车，线路≤10 km、≤30 min、最多3个上车站点；学校访问另列。
@@ -64,3 +66,17 @@ python scripts/restore_results.py --all
 ## 后续更新
 
 本对话后续新增的研究实验同步维护代码、输入、完整归档、图表与报告，历史结果按实验目录保留。最新更新记录见[研究日志](docs/RESEARCH_LOG.md)。
+
+## 最新走行距离实验的运行
+
+建议在独立Python虚拟环境安装two_stage_sbrp/walk_radius_requirements.txt；本轮SciPy为1.16.3，未改变其他实验的依赖文件。恢复历史结果后可直接查看报告；重新求解另设输出目录：
+
+~~~bash
+python scripts/restore_results.py --experiment walk_radius_unrestricted_178_20261207
+cd two_stage_sbrp
+python report_walk_radius_unrestricted.py
+python walk_radius_unrestricted_experiment.py --output results/walk_radius_new --workers 2
+python report_walk_radius_unrestricted.py --output results/walk_radius_new --replay
+~~~
+
+个人走行上限是硬约束；100/150/200米为研究场景，未核验实际道路安全、过街或合法停靠条件。保留此前更严格距离方案，选出的实际最大走行可以小于允许上限。

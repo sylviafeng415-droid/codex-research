@@ -1,0 +1,17 @@
+﻿cap_m,layout,groups,physical_pickups,collection_stops,home_pickups,status,message,gap,dual_bound,objective,walking_penalty,secondary_status,vehicles,operator_cost
+100,L001,189,167,11,156,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,167.0,7709.603256914721,0.0,0,22,6453.766741105509
+100,L001,189,167,11,156,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,173.2363908003016,7709.603256914721,0.25,,22,6453.766741105509
+150,L002,204,153,25,128,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,153.0,7585.515649722299,0.0,0,22,6324.660832014601
+150,L006,204,157,21,136,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,172.2634645132808,7601.633782060736,0.25,,22,6340.601300088291
+200,L003,236,140,37,103,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,140.0,7356.554950882653,0.0,0,21,6099.501189094439
+200,L007,236,156,21,135,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,172.0995982622719,7590.169712563123,0.25,,22,6332.779578907341
+250,L008,285,124,44,80,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,124.0,6988.087388429534,0.0,0,18,5593.996813426332
+250,L009,285,155,21,134,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,171.83760802609922,7594.686168368276,0.25,,22,6336.012495872148
+300,L010,353,109,51,58,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,109.0,6790.1434679393005,0.0,0,18,5387.8105908380785
+300,L011,353,154,22,132,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,171.81569351341074,7494.894902382383,0.25,,20,6188.464519188823
+400,L012,569,91,59,32,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,91.0,6315.692268332308,0.0,0,16,4825.485322772904
+400,L011,569,154,22,132,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,171.81569351341074,7494.894902382383,0.25,,20,6188.464519188823
+500,L013,1315,76,57,19,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,76.0,5917.849779931548,0.0,0,14,4309.070184405253
+500,L011,1315,154,22,132,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,171.8156935134107,7494.894902382383,0.25,,20,6188.464519188823
+600,L005,2958,59,54,5,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,58.99999999999999,5444.982430735052,0.0,0,12,3748.852963254964
+600,L011,2958,154,22,132,0,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0,171.8156935134107,7494.894902382383,0.25,,20,6188.464519188823

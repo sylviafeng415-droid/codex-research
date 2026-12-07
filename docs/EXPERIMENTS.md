@@ -42,3 +42,11 @@
 [短走行聚类诊断报告](../two_stage_sbrp/results/short_walk_diagnosis_20261207/短走行聚类诊断报告.md)：旧100/150/200m布局存在漏合并，原成本比较需重新验证。
 
 [硬走行可达分组与多布局排线重建实验](../two_stage_sbrp/results/walk_accessible_v2_20261207/算法重建实验报告.md)：原178人、6档距离、30次排线搜索，完整归档可恢复，附全部统计指标。
+
+## 2026-12-07：个人走行上限与取消线路长度/站数限制
+
+- [实验报告](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/走行距离上限实验报告.md)
+- [九档运行参数](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/运行结果汇总.csv)
+- [逐车运行参数](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/逐车运行参数.csv)
+- [逐生走行与乘车](../two_stage_sbrp/results/walk_radius_unrestricted_178_20261207/学生走行与乘车.csv)
+- 完整归档442个文件；取消10km和所有站数限制，保留25座/30min。9档、14种布局、42次新搜索。

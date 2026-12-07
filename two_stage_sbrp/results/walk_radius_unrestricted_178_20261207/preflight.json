@@ -1,0 +1,76 @@
+{
+  "layouts": 14,
+  "feasibility": [
+    {
+      "layout": "L000",
+      "stops": 178,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L001",
+      "stops": 167,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L002",
+      "stops": 153,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L003",
+      "stops": 140,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L004",
+      "stops": 120,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L005",
+      "stops": 59,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L006",
+      "stops": 157,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L007",
+      "stops": 156,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L008",
+      "stops": 124,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L009",
+      "stops": 155,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L010",
+      "stops": 109,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L011",
+      "stops": 154,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L012",
+      "stops": 91,
+      "infeasible_single_pickups": []
+    },
+    {
+      "layout": "L013",
+      "stops": 76,
+      "infeasible_single_pickups": []
+    }
+  ],
+  "all_178_preserved": true
+}

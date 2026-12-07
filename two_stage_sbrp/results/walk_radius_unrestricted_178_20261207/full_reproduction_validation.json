@@ -1,0 +1,8 @@
+{
+  "searches_compared": 42,
+  "layouts_compared": 14,
+  "scenario_metrics_exact": true,
+  "deterministic_fields_exact": true,
+  "source_transfer_only_normalization": "one extra final newline removed from copied shared files; repository source byte hashes then match; no executable code tokens changed",
+  "comparison_scope": "same input, parameters, environment and seeds; same-machine full reproducibility check, not independent-data validation"
+}

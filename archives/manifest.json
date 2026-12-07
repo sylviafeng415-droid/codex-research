@@ -541,6 +541,16 @@
       "files": 305,
       "uncompressed_bytes": 6647728,
       "parts": []
+    },
+    {
+      "experiment": "walk_radius_unrestricted_178_20261207",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_radius_unrestricted_178_20261207",
+      "archive": "archives/two_stage_sbrp__walk_radius_unrestricted_178_20261207.tar.xz",
+      "sha256": "1060cdd93344c452d3204f525723d16149b3c663c30655fda736f8905d6da1b1",
+      "bytes": 1049624,
+      "files": 442,
+      "uncompressed_bytes": 9855119
     }
   ]
 }

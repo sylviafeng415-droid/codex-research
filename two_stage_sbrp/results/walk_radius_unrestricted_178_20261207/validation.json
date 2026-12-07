@@ -1,0 +1,17 @@
+{
+  "students": 178,
+  "scenarios": 9,
+  "unique_layouts": 14,
+  "new_searches": 42,
+  "all_search_finals_independently_audited": true,
+  "all_selected_layouts_independently_audited": true,
+  "individual_walk_cap_passed": true,
+  "no_route_length_constraint": true,
+  "no_pickup_count_constraint": true,
+  "route_duration_30min_retained": true,
+  "tighter_policy_candidates_preserved": true,
+  "objective_nonincreasing_in_walk_cap": true,
+  "prior_selected_objectives_not_worsened": true,
+  "global_joint_optimality_proven": false,
+  "elapsed_solver_and_selection_s": 29.552750584000023
+}

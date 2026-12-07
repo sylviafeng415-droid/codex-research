@@ -1,0 +1,99 @@
+{
+  "scenarios": [
+    {
+      "cap_m": 0,
+      "students": 178,
+      "max_walk_m": 0.0,
+      "max_route_min": 29.92643788413882,
+      "max_route_km": 12.522738538755974,
+      "max_pickups": 13,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 100,
+      "students": 178,
+      "max_walk_m": 100.00000000000006,
+      "max_route_min": 29.92643788413882,
+      "max_route_km": 12.522738538755974,
+      "max_pickups": 12,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 150,
+      "students": 178,
+      "max_walk_m": 150.0,
+      "max_route_min": 29.965611715797344,
+      "max_route_km": 12.569642358117315,
+      "max_pickups": 11,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 200,
+      "students": 178,
+      "max_walk_m": 200.00000000000023,
+      "max_route_min": 28.174751178480804,
+      "max_route_km": 11.694682587061552,
+      "max_pickups": 9,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 250,
+      "students": 178,
+      "max_walk_m": 250.00000000000023,
+      "max_route_min": 29.984003039276576,
+      "max_route_km": 12.783668186304956,
+      "max_pickups": 9,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 300,
+      "students": 178,
+      "max_walk_m": 300.0000000000002,
+      "max_route_min": 29.998371749475645,
+      "max_route_km": 12.607179990310067,
+      "max_pickups": 9,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 400,
+      "students": 178,
+      "max_walk_m": 400.0000000000002,
+      "max_route_min": 29.986343024173035,
+      "max_route_km": 12.718171512086515,
+      "max_pickups": 8,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 500,
+      "students": 178,
+      "max_walk_m": 500.00000000000045,
+      "max_route_min": 29.895470842222366,
+      "max_route_km": 12.868568754444517,
+      "max_pickups": 7,
+      "individual_walk_passed": true
+    },
+    {
+      "cap_m": 600,
+      "students": 178,
+      "max_walk_m": 600.0000000000007,
+      "max_route_min": 28.9740129575694,
+      "max_route_km": 12.272081991084201,
+      "max_pickups": 7,
+      "individual_walk_passed": true
+    }
+  ],
+  "vehicle_records": 166,
+  "student_scenario_records": 1602,
+  "all_178_preserved": true,
+  "only_duration_route_limit": true,
+  "all_individual_distance_limits_passed": true,
+  "objective_nesting_passed": true,
+  "source_hashes_match": true,
+  "replay": {
+    "layout": "L003",
+    "seed": 0,
+    "iterations": 5000,
+    "all_deterministic_fields_exact": true,
+    "full_study_rerun": false
+  }
+}

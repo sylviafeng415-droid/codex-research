@@ -1,0 +1,11 @@
+{
+  "formal_searches": 42,
+  "full_reproduction_searches": 42,
+  "replay_searches": 1,
+  "unit_tests_passed": 21,
+  "source_and_data_hashes_verified": true,
+  "solver_exit_code": 0,
+  "report_exit_code": 0,
+  "environment_note": "SciPy1.15.3 macOS wheel failed to load; isolated environment uses1.16.3. No scientific parameters changed.",
+  "report_source_sha256": "749132ac643e7bd03baf72029c85988e4e662b54696434c6cc0b4e5f6c4454aa"
+}

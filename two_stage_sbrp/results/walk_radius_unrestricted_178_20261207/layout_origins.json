@@ -1,0 +1,117 @@
+[
+  {
+    "layout": "L000",
+    "source_cap_m": 0,
+    "origin": "prior:baseline000"
+  },
+  {
+    "layout": "L001",
+    "source_cap_m": 100,
+    "origin": "prior:minpoints"
+  },
+  {
+    "layout": "L002",
+    "source_cap_m": 150,
+    "origin": "prior:minpoints"
+  },
+  {
+    "layout": "L003",
+    "source_cap_m": 200,
+    "origin": "prior:minpoints"
+  },
+  {
+    "layout": "L004",
+    "source_cap_m": 300,
+    "origin": "prior:baseline300"
+  },
+  {
+    "layout": "L005",
+    "source_cap_m": 600,
+    "origin": "prior:minpoints"
+  },
+  {
+    "layout": "L000",
+    "source_cap_m": 0,
+    "origin": "native:door"
+  },
+  {
+    "layout": "L001",
+    "source_cap_m": 100,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L001",
+    "source_cap_m": 100,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L002",
+    "source_cap_m": 150,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L006",
+    "source_cap_m": 150,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L003",
+    "source_cap_m": 200,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L007",
+    "source_cap_m": 200,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L008",
+    "source_cap_m": 250,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L009",
+    "source_cap_m": 250,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L010",
+    "source_cap_m": 300,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L011",
+    "source_cap_m": 300,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L012",
+    "source_cap_m": 400,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L011",
+    "source_cap_m": 400,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L013",
+    "source_cap_m": 500,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L011",
+    "source_cap_m": 500,
+    "origin": "native:penalty0.25"
+  },
+  {
+    "layout": "L005",
+    "source_cap_m": 600,
+    "origin": "native:penalty0"
+  },
+  {
+    "layout": "L011",
+    "source_cap_m": 600,
+    "origin": "native:penalty0.25"
+  }
+]
