@@ -69,6 +69,15 @@ class CostTimeProblem:
             ride_student_min=ride,walk_student_min=self.walk_min,distance_km=sum(x[2] for x in options),
             fleet_route_min=sum(x[3] for x in options),school_orders=[list(x[4]) for x in options])
 
+    def route_objective_excluding_walk(self,route,beta):
+        """Comparable route contribution; layout-wide walking is constant.
+
+        Use for repair deltas, including a newly opened route. Calling score on
+        a route fragment would add the whole layout's walking constant.
+        """
+        option=self.route_choice(route,beta)
+        return self.scalar(option[0],option[1],beta)
+
     def feasible(self,routes):
         p=self.base
         return (0<len(routes)<=self.parameters.max_vehicles and
@@ -124,11 +133,11 @@ class CostTimeProblem:
                 choices=[]
                 for a,r in enumerate(routes):
                     if sum(p.load[r])+p.load[node]>p.capacity:continue
-                    old=self.score([r],beta)['objective']
+                    old=self.route_objective_excluding_walk(r,beta)
                     for pos in self.insertion_positions(r,node,rng):
                         new=r[:pos]+[node]+r[pos:]
-                        choices.append((self.score([new],beta)['objective']-old,a,new))
-                if len(routes)<self.parameters.max_vehicles:choices.append((self.score([[node]],beta)['objective'],len(routes),[node]))
+                        choices.append((self.route_objective_excluding_walk(new,beta)-old,a,new))
+                if len(routes)<self.parameters.max_vehicles:choices.append((self.route_objective_excluding_walk([node],beta),len(routes),[node]))
                 if not choices:return None
                 _,a,new=min(choices,key=lambda x:(x[0],x[1],x[2]))
                 if a==len(routes):routes.append(new)

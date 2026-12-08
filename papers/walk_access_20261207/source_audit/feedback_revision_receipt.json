@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-08",
+  "source": "walk_radius_feedback5_178_20261208",
+  "source_sha256": "54737e70e6d24c565ec75bd474c851bbe682aaeda4727f8a99895d143684fb29",
+  "manuscript_sha256": "68e3df8f25dfe0773cbb4284578953dc677a542b2c8202e9a16c52b2c960fc89",
+  "display_equations": 27,
+  "tables": 15,
+  "new_optimization": true,
+  "review": "new algorithm not independently re-reviewed",
+  "author_authority": "修正增量成本计算问题，增加候选组的送校可行性检查和排线后的站点反馈，再重新运行5元/km下的九档走行上限实验，对比修改前后的结果，并同步更新文稿和GitHub仓库。"
+}

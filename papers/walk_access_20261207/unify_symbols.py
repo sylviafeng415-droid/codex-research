@@ -162,7 +162,7 @@ def apply(s):
     # Render newly introduced prose math as editable inline formulas.
     for a,b in [
       ('共同站址记为p_g',r'共同站址记为$\boldsymbol p_g$'),
-      ('m_max',r'$m_{\max}$'),('θ_m',r'$\theta_m$'),('θ_min',r'$\theta_{\min}$')]:
+      ('m_max',r'$m_{\max}$'),('θ_min',r'$\theta_{\min}$'),('θ_m',r'$\theta_m$')]:
         s=s.replace(a,b)
     s=s.replace('### 3.2 九档走行上限下的总体结果',STATS+'\n### 3.2 九档走行上限下的总体结果')
     assert '20元' not in s and r'\mathcal' not in s

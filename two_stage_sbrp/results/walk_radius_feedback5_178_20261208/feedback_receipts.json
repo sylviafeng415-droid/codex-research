@@ -1,0 +1,1017 @@
+[
+  {
+    "round": 1,
+    "cap_m": 100,
+    "parent": "L001",
+    "child": "F000",
+    "method": "school",
+    "source_students": [
+      52,
+      56
+    ],
+    "pressure": 44.95638948717321,
+    "parent_objective": 4519.278201085589,
+    "status": "evaluated",
+    "child_objective": 4442.359252455302,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 100,
+    "parent": "L001",
+    "child": "F001",
+    "method": "school",
+    "source_students": [
+      12,
+      141
+    ],
+    "pressure": 41.89325971777096,
+    "parent_objective": 4519.278201085589,
+    "status": "evaluated",
+    "child_objective": 4519.919826456708,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 150,
+    "parent": "L002",
+    "child": "F002",
+    "method": "school",
+    "source_students": [
+      122,
+      159
+    ],
+    "pressure": 47.426927458128226,
+    "parent_objective": 4422.796436642475,
+    "status": "evaluated",
+    "child_objective": 4425.244836486099,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 150,
+    "parent": "L002",
+    "child": "F003",
+    "method": "spatial",
+    "source_students": [
+      45,
+      51
+    ],
+    "pressure": 45.389030740763204,
+    "parent_objective": 4422.796436642475,
+    "status": "evaluated",
+    "child_objective": 4422.152666572012,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 200,
+    "parent": "L003",
+    "child": "F004",
+    "method": "school",
+    "source_students": [
+      52,
+      56
+    ],
+    "pressure": 58.57749057483667,
+    "parent_objective": 4346.827070197726,
+    "status": "evaluated",
+    "child_objective": 4349.748960539853,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 200,
+    "parent": "L003",
+    "child": "F005",
+    "method": "school",
+    "source_students": [
+      106,
+      162
+    ],
+    "pressure": 55.079544847756395,
+    "parent_objective": 4346.827070197726,
+    "status": "evaluated",
+    "child_objective": 4401.554569883539,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 250,
+    "parent": "L008",
+    "child": "F006",
+    "method": "school",
+    "source_students": [
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 78.12271180249591,
+    "parent_objective": 4142.589778359786,
+    "status": "evaluated",
+    "child_objective": 4150.6314184171915,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 250,
+    "parent": "L008",
+    "child": "F007",
+    "method": "door",
+    "source_students": [
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 78.12271180249591,
+    "parent_objective": 4142.589778359786,
+    "status": "evaluated",
+    "child_objective": 4149.1819393517735,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 250,
+    "parent": "L008",
+    "child": "F008",
+    "method": "school",
+    "source_students": [
+      111,
+      169,
+      174
+    ],
+    "pressure": 64.14108534052484,
+    "parent_objective": 4142.589778359786,
+    "status": "evaluated",
+    "child_objective": 4143.911062520042,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 250,
+    "parent": "L008",
+    "child": "F009",
+    "method": "spatial",
+    "source_students": [
+      111,
+      169,
+      174
+    ],
+    "pressure": 64.14108534052484,
+    "parent_objective": 4142.589778359786,
+    "status": "evaluated",
+    "child_objective": 4143.883655856851,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 250,
+    "parent": "L008",
+    "child": "F010",
+    "method": "door",
+    "source_students": [
+      111,
+      169,
+      174
+    ],
+    "pressure": 64.14108534052484,
+    "parent_objective": 4142.589778359786,
+    "status": "evaluated",
+    "child_objective": 4145.532542932532,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 300,
+    "parent": "L010",
+    "child": "F011",
+    "method": "school",
+    "source_students": [
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 81.79043143687264,
+    "parent_objective": 4037.8273442839727,
+    "status": "evaluated",
+    "child_objective": 3954.8396322399703,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 300,
+    "parent": "L010",
+    "child": "F012",
+    "method": "door",
+    "source_students": [
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 81.79043143687264,
+    "parent_objective": 4037.8273442839727,
+    "status": "evaluated",
+    "child_objective": 4009.2935119706644,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 300,
+    "parent": "L010",
+    "child": "F013",
+    "method": "school",
+    "source_students": [
+      41,
+      68,
+      81
+    ],
+    "pressure": 62.64229280977091,
+    "parent_objective": 4037.8273442839727,
+    "status": "evaluated",
+    "child_objective": 4039.5772459101927,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 300,
+    "parent": "L010",
+    "child": "F014",
+    "method": "door",
+    "source_students": [
+      41,
+      68,
+      81
+    ],
+    "pressure": 62.64229280977091,
+    "parent_objective": 4037.8273442839727,
+    "status": "evaluated",
+    "child_objective": 4037.5288914138623,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 400,
+    "parent": "L012",
+    "child": "F015",
+    "method": "school",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 117.87777580086329,
+    "parent_objective": 3855.182852618082,
+    "status": "evaluated",
+    "child_objective": 3856.025961994209,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 400,
+    "parent": "L012",
+    "child": "F016",
+    "method": "spatial",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 117.87777580086329,
+    "parent_objective": 3855.182852618082,
+    "status": "evaluated",
+    "child_objective": 3856.3353857986613,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 400,
+    "parent": "L012",
+    "child": "F017",
+    "method": "door",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 117.87777580086329,
+    "parent_objective": 3855.182852618082,
+    "status": "evaluated",
+    "child_objective": 3853.7312083897896,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 400,
+    "parent": "L012",
+    "child": "F018",
+    "method": "spatial",
+    "source_students": [
+      73,
+      116,
+      139
+    ],
+    "pressure": 68.60343221505244,
+    "parent_objective": 3855.182852618082,
+    "status": "evaluated",
+    "child_objective": 3857.1310347650897,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 400,
+    "parent": "L012",
+    "child": "F019",
+    "method": "door",
+    "source_students": [
+      73,
+      116,
+      139
+    ],
+    "pressure": 68.60343221505244,
+    "parent_objective": 3855.182852618082,
+    "status": "evaluated",
+    "child_objective": 3832.9585802695956,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 500,
+    "parent": "L013",
+    "child": "F020",
+    "method": "school",
+    "source_students": [
+      35,
+      100,
+      106,
+      148
+    ],
+    "pressure": 105.76936420049527,
+    "parent_objective": 3645.9277813875915,
+    "status": "evaluated",
+    "child_objective": 3649.7762730193026,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 500,
+    "parent": "L013",
+    "child": "F021",
+    "method": "spatial",
+    "source_students": [
+      35,
+      100,
+      106,
+      148
+    ],
+    "pressure": 105.76936420049527,
+    "parent_objective": 3645.9277813875915,
+    "status": "evaluated",
+    "child_objective": 3647.4367462553864,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 500,
+    "parent": "L013",
+    "child": "F022",
+    "method": "door",
+    "source_students": [
+      35,
+      100,
+      106,
+      148
+    ],
+    "pressure": 105.76936420049527,
+    "parent_objective": 3645.9277813875915,
+    "status": "evaluated",
+    "child_objective": 3678.931047324929,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 500,
+    "parent": "L013",
+    "child": "F023",
+    "method": "school",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 96.45094107391341,
+    "parent_objective": 3645.9277813875915,
+    "status": "evaluated",
+    "child_objective": 3654.852533592677,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 500,
+    "parent": "L013",
+    "child": "F024",
+    "method": "spatial",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 96.45094107391341,
+    "parent_objective": 3645.9277813875915,
+    "status": "evaluated",
+    "child_objective": 3652.943535162751,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 500,
+    "parent": "L013",
+    "child": "F025",
+    "method": "door",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 96.45094107391341,
+    "parent_objective": 3645.9277813875915,
+    "status": "evaluated",
+    "child_objective": 3762.6982909281874,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 600,
+    "parent": "L005",
+    "child": "F026",
+    "method": "school",
+    "source_students": [
+      14,
+      78,
+      92,
+      129,
+      131,
+      172
+    ],
+    "pressure": 128.75285641497206,
+    "parent_objective": 3502.6667585299283,
+    "status": "evaluated",
+    "child_objective": 3507.7682201758284,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 600,
+    "parent": "L005",
+    "child": "F027",
+    "method": "spatial",
+    "source_students": [
+      14,
+      78,
+      92,
+      129,
+      131,
+      172
+    ],
+    "pressure": 128.75285641497206,
+    "parent_objective": 3502.6667585299283,
+    "status": "evaluated",
+    "child_objective": 3488.8572233527366,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 600,
+    "parent": "L005",
+    "child": "F028",
+    "method": "door",
+    "source_students": [
+      14,
+      78,
+      92,
+      129,
+      131,
+      172
+    ],
+    "pressure": 128.75285641497206,
+    "parent_objective": 3502.6667585299283,
+    "status": "evaluated",
+    "child_objective": 3511.9177350115324,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 600,
+    "parent": "L005",
+    "child": "F029",
+    "method": "school",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 106.61071342186722,
+    "parent_objective": 3502.6667585299283,
+    "status": "evaluated",
+    "child_objective": 3487.132590900896,
+    "improves_parent": true
+  },
+  {
+    "round": 1,
+    "cap_m": 600,
+    "parent": "L005",
+    "child": "F030",
+    "method": "spatial",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 106.61071342186722,
+    "parent_objective": 3502.6667585299283,
+    "status": "evaluated",
+    "child_objective": 3508.4502332441243,
+    "improves_parent": false
+  },
+  {
+    "round": 1,
+    "cap_m": 600,
+    "parent": "L005",
+    "child": "F031",
+    "method": "door",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 106.61071342186722,
+    "parent_objective": 3502.6667585299283,
+    "status": "evaluated",
+    "child_objective": 3513.440587614502,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 200,
+    "parent": "L003",
+    "existing": "F004",
+    "method": "school",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 200,
+    "parent": "L003",
+    "existing": "F005",
+    "method": "school",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 250,
+    "parent": "L008",
+    "existing": "F006",
+    "method": "school",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 250,
+    "parent": "L008",
+    "existing": "F007",
+    "method": "door",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 250,
+    "parent": "L008",
+    "existing": "F008",
+    "method": "school",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 250,
+    "parent": "L008",
+    "existing": "F009",
+    "method": "spatial",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 250,
+    "parent": "L008",
+    "existing": "F010",
+    "method": "door",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 500,
+    "parent": "L013",
+    "existing": "F020",
+    "method": "school",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 500,
+    "parent": "L013",
+    "existing": "F021",
+    "method": "spatial",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 500,
+    "parent": "L013",
+    "existing": "F022",
+    "method": "door",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 500,
+    "parent": "L013",
+    "existing": "F023",
+    "method": "school",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 500,
+    "parent": "L013",
+    "existing": "F024",
+    "method": "spatial",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 500,
+    "parent": "L013",
+    "existing": "F025",
+    "method": "door",
+    "status": "duplicate"
+  },
+  {
+    "round": 2,
+    "cap_m": 100,
+    "parent": "F000",
+    "child": "F032",
+    "method": "spatial",
+    "source_students": [
+      8,
+      16
+    ],
+    "pressure": 54.02767069449741,
+    "parent_objective": 4442.359252455302,
+    "status": "evaluated",
+    "child_objective": 4415.590446626091,
+    "improves_parent": true
+  },
+  {
+    "round": 2,
+    "cap_m": 100,
+    "parent": "F000",
+    "child": "F033",
+    "method": "school",
+    "source_students": [
+      41,
+      68
+    ],
+    "pressure": 49.60727489347506,
+    "parent_objective": 4442.359252455302,
+    "status": "evaluated",
+    "child_objective": 4551.0151994804755,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 150,
+    "parent": "F003",
+    "child": "F034",
+    "method": "school",
+    "source_students": [
+      122,
+      159
+    ],
+    "pressure": 47.426927458128226,
+    "parent_objective": 4422.152666572012,
+    "status": "evaluated",
+    "child_objective": 4424.6010664156365,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 150,
+    "parent": "F003",
+    "child": "F035",
+    "method": "school",
+    "source_students": [
+      106,
+      162
+    ],
+    "pressure": 44.86732170532494,
+    "parent_objective": 4422.152666572012,
+    "status": "evaluated",
+    "child_objective": 4421.7228245621445,
+    "improves_parent": true
+  },
+  {
+    "round": 2,
+    "cap_m": 300,
+    "parent": "F011",
+    "child": "F036",
+    "method": "school",
+    "source_students": [
+      129,
+      131,
+      172
+    ],
+    "pressure": 63.56974928978701,
+    "parent_objective": 3954.8396322399703,
+    "status": "evaluated",
+    "child_objective": 3956.8153856130402,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 300,
+    "parent": "F011",
+    "child": "F037",
+    "method": "spatial",
+    "source_students": [
+      129,
+      131,
+      172
+    ],
+    "pressure": 63.56974928978701,
+    "parent_objective": 3954.8396322399703,
+    "status": "evaluated",
+    "child_objective": 4057.1796724086207,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 300,
+    "parent": "F011",
+    "child": "F038",
+    "method": "door",
+    "source_students": [
+      129,
+      131,
+      172
+    ],
+    "pressure": 63.56974928978701,
+    "parent_objective": 3954.8396322399703,
+    "status": "evaluated",
+    "child_objective": 4063.0606151993743,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 300,
+    "parent": "F011",
+    "child": "F039",
+    "method": "school",
+    "source_students": [
+      41,
+      68,
+      81
+    ],
+    "pressure": 54.75636971595049,
+    "parent_objective": 3954.8396322399703,
+    "status": "evaluated",
+    "child_objective": 3956.9861161136396,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 300,
+    "parent": "F011",
+    "child": "F040",
+    "method": "door",
+    "source_students": [
+      41,
+      68,
+      81
+    ],
+    "pressure": 54.75636971595049,
+    "parent_objective": 3954.8396322399703,
+    "status": "evaluated",
+    "child_objective": 3957.696468968158,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 400,
+    "parent": "F019",
+    "child": "F041",
+    "method": "school",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 99.33813421301059,
+    "parent_objective": 3832.9585802695956,
+    "status": "evaluated",
+    "child_objective": 3837.6515183048086,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 400,
+    "parent": "F019",
+    "child": "F042",
+    "method": "spatial",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 99.33813421301059,
+    "parent_objective": 3832.9585802695956,
+    "status": "evaluated",
+    "child_objective": 3835.3695001123524,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 400,
+    "parent": "F019",
+    "child": "F043",
+    "method": "door",
+    "source_students": [
+      2,
+      8,
+      16,
+      79,
+      99
+    ],
+    "pressure": 99.33813421301059,
+    "parent_objective": 3832.9585802695956,
+    "status": "evaluated",
+    "child_objective": 3842.9286923510367,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 400,
+    "parent": "F019",
+    "child": "F044",
+    "method": "school",
+    "source_students": [
+      22,
+      102
+    ],
+    "pressure": 64.0935025285281,
+    "parent_objective": 3832.9585802695956,
+    "status": "evaluated",
+    "child_objective": 3958.3547263688874,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 600,
+    "parent": "F029",
+    "child": "F045",
+    "method": "school",
+    "source_students": [
+      14,
+      78,
+      92,
+      129,
+      131,
+      172
+    ],
+    "pressure": 128.75285641497206,
+    "parent_objective": 3487.132590900896,
+    "status": "evaluated",
+    "child_objective": 3492.234052546796,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 600,
+    "parent": "F029",
+    "child": "F046",
+    "method": "spatial",
+    "source_students": [
+      14,
+      78,
+      92,
+      129,
+      131,
+      172
+    ],
+    "pressure": 128.75285641497206,
+    "parent_objective": 3487.132590900896,
+    "status": "evaluated",
+    "child_objective": 3489.6940512440096,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 600,
+    "parent": "F029",
+    "child": "F047",
+    "method": "door",
+    "source_students": [
+      14,
+      78,
+      92,
+      129,
+      131,
+      172
+    ],
+    "pressure": 128.75285641497206,
+    "parent_objective": 3487.132590900896,
+    "status": "evaluated",
+    "child_objective": 3496.3835673824997,
+    "improves_parent": false
+  },
+  {
+    "round": 2,
+    "cap_m": 600,
+    "parent": "F029",
+    "child": "F048",
+    "method": "school",
+    "source_students": [
+      35,
+      100,
+      106,
+      148,
+      162
+    ],
+    "pressure": 97.92091057494135,
+    "parent_objective": 3487.132590900896,
+    "status": "evaluated",
+    "child_objective": 3486.468403318,
+    "improves_parent": true
+  },
+  {
+    "round": 2,
+    "cap_m": 600,
+    "parent": "F029",
+    "child": "F049",
+    "method": "spatial",
+    "source_students": [
+      35,
+      100,
+      106,
+      148,
+      162
+    ],
+    "pressure": 97.92091057494135,
+    "parent_objective": 3487.132590900896,
+    "status": "evaluated",
+    "child_objective": 3482.077211043852,
+    "improves_parent": true
+  },
+  {
+    "round": 2,
+    "cap_m": 600,
+    "parent": "F029",
+    "child": "F050",
+    "method": "door",
+    "source_students": [
+      35,
+      100,
+      106,
+      148,
+      162
+    ],
+    "pressure": 97.92091057494135,
+    "parent_objective": 3487.132590900896,
+    "status": "evaluated",
+    "child_objective": 3501.8536073936602,
+    "improves_parent": false
+  }
+]

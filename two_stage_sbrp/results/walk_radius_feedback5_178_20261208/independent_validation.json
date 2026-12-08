@@ -1,0 +1,56 @@
+{
+  "selected_scenarios": [
+    {
+      "cap_m": 0,
+      "all_passed": true
+    },
+    {
+      "cap_m": 100,
+      "all_passed": true
+    },
+    {
+      "cap_m": 150,
+      "all_passed": true
+    },
+    {
+      "cap_m": 200,
+      "all_passed": true
+    },
+    {
+      "cap_m": 250,
+      "all_passed": true
+    },
+    {
+      "cap_m": 300,
+      "all_passed": true
+    },
+    {
+      "cap_m": 400,
+      "all_passed": true
+    },
+    {
+      "cap_m": 500,
+      "all_passed": true
+    },
+    {
+      "cap_m": 600,
+      "all_passed": true
+    }
+  ],
+  "matched_starts_and_budgets_verified": true,
+  "replay": {
+    "layout": "L003",
+    "seed": 0,
+    "deterministic_fields_identical": true,
+    "coverage": "one prespecified repaired run; not all searches"
+  },
+  "legacy_emulation_check": {
+    "proposals": 50,
+    "identical_seed_results_match": true,
+    "frozen_source_sha256": "6a61a80bb0db5d188411a004a2ec90611372fec8d6a3c0a41736eb8d014c72c8"
+  },
+  "unit_tests": {
+    "passed": 22,
+    "new": 4
+  }
+}

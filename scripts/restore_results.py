@@ -13,7 +13,7 @@ def sha(data):
 
 def restore(entry, destination, verify_only=False):
     archive = ROOT / entry['archive']
-    if entry.get('parts'):
+    if 'parts' in entry:
         pieces = []
         for part in entry['parts']:
             data = (ROOT / part['path']).read_bytes()
@@ -87,4 +87,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-

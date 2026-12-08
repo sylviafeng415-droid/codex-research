@@ -1,0 +1,107 @@
+{
+  "students": 178,
+  "scenarios": 9,
+  "per_km": 5,
+  "capacity": 25,
+  "duration_min": 30,
+  "selected_schedule_recomputed": true,
+  "all_walk_caps_passed": true,
+  "source_bytes_unchanged": true,
+  "group_filter_rejections": 0,
+  "feedback_proposals": 64,
+  "feedback_unique_layouts": 51,
+  "feedback_improving_proposals": 13,
+  "matched_budget_legacy_and_repair": true,
+  "additional_feedback_budget_disclosed": true,
+  "global_optimality_proven": false,
+  "search_counts": {
+    "legacy_searches": 42,
+    "repair_searches": 42,
+    "new_screened_layout_searches": 0,
+    "feedback_searches": 153
+  },
+  "selected_audits": [
+    {
+      "cap_m": 0,
+      "students": 178,
+      "vehicles": 23,
+      "max_walk_m": 0.0,
+      "max_route_min": 29.92643788413882,
+      "max_vehicle_load": 13,
+      "objective": 4639.362141114939
+    },
+    {
+      "cap_m": 100,
+      "students": 178,
+      "vehicles": 19,
+      "max_walk_m": 100.00000000000006,
+      "max_route_min": 29.8875507552205,
+      "max_vehicle_load": 17,
+      "objective": 4415.590446626091
+    },
+    {
+      "cap_m": 150,
+      "students": 178,
+      "vehicles": 19,
+      "max_walk_m": 100.00000000000006,
+      "max_route_min": 29.8875507552205,
+      "max_vehicle_load": 17,
+      "objective": 4415.590446626091
+    },
+    {
+      "cap_m": 200,
+      "students": 178,
+      "vehicles": 20,
+      "max_walk_m": 200.00000000000023,
+      "max_route_min": 29.67397330163162,
+      "max_vehicle_load": 14,
+      "objective": 4346.827070197726
+    },
+    {
+      "cap_m": 250,
+      "students": 178,
+      "vehicles": 18,
+      "max_walk_m": 250.00000000000023,
+      "max_route_min": 29.984003039276576,
+      "max_vehicle_load": 16,
+      "objective": 4142.589778359786
+    },
+    {
+      "cap_m": 300,
+      "students": 178,
+      "vehicles": 17,
+      "max_walk_m": 300.0000000000002,
+      "max_route_min": 29.94501884103915,
+      "max_vehicle_load": 15,
+      "objective": 3954.8396322399703
+    },
+    {
+      "cap_m": 400,
+      "students": 178,
+      "vehicles": 16,
+      "max_walk_m": 400.0000000000002,
+      "max_route_min": 29.986343024173035,
+      "max_vehicle_load": 20,
+      "objective": 3832.9585802695956
+    },
+    {
+      "cap_m": 500,
+      "students": 178,
+      "vehicles": 14,
+      "max_walk_m": 500.00000000000045,
+      "max_route_min": 29.248870054599106,
+      "max_vehicle_load": 21,
+      "objective": 3645.9277813875915
+    },
+    {
+      "cap_m": 600,
+      "students": 178,
+      "vehicles": 12,
+      "max_walk_m": 600.0000000000007,
+      "max_route_min": 29.38054434123505,
+      "max_vehicle_load": 21,
+      "objective": 3482.077211043852
+    }
+  ],
+  "elapsed_s": 144.89978233299917
+}

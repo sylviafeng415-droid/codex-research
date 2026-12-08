@@ -1,0 +1,66 @@
+[
+  {
+    "cap_m": 100,
+    "generated": 189,
+    "kept": 189,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 150,
+    "generated": 204,
+    "kept": 204,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 200,
+    "generated": 236,
+    "kept": 236,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 250,
+    "generated": 285,
+    "kept": 285,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 300,
+    "generated": 353,
+    "kept": 353,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 400,
+    "generated": 569,
+    "kept": 569,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 500,
+    "generated": 1315,
+    "kept": 1315,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  },
+  {
+    "cap_m": 600,
+    "generated": 2958,
+    "kept": 2958,
+    "rejected": 0,
+    "rejections": [],
+    "scope": "LP-selected site; rejected sites do not prove all possible sites infeasible"
+  }
+]

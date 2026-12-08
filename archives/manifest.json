@@ -1,6 +1,6 @@
 {
   "format": "tar.xz",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "entries": [
     {
       "experiment": "address_density",
@@ -581,6 +581,26 @@
       "bytes": 125568,
       "files": 9,
       "uncompressed_bytes": 1183019
+    },
+    {
+      "experiment": "walk_radius_feedback5_178_20261208",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_radius_feedback5_178_20261208",
+      "archive": "archives/two_stage_sbrp__walk_radius_feedback5_178_20261208.tar.xz",
+      "sha256": "fc16d1cb2d89de060229314009fe2132f85dd62134004291ede8afe8468bb4ab",
+      "bytes": 463508,
+      "files": 721,
+      "uncompressed_bytes": 15621577
+    },
+    {
+      "experiment": "walk_radius_feedback5_statistics_20261208",
+      "category": "two_stage_sbrp",
+      "prefix": "two_stage_sbrp/results/walk_radius_feedback5_statistics_20261208",
+      "archive": "archives/two_stage_sbrp__walk_radius_feedback5_statistics_20261208.tar.xz",
+      "sha256": "384efea2dcfe728012e73ac11be6279f68b741d6d971dcb79619aeeea28b429f",
+      "bytes": 100380,
+      "files": 6,
+      "uncompressed_bytes": 1174073
     }
   ]
 }

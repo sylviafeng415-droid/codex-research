@@ -1,0 +1,110 @@
+{
+  "experiment": "walk_radius_feedback5_178_20261208",
+  "date": "2026-12-08",
+  "students": 178,
+  "capacity": 25,
+  "distance_caps_m": [
+    0,
+    100,
+    150,
+    200,
+    250,
+    300,
+    400,
+    500,
+    600
+  ],
+  "partition_penalties": [
+    0.0,
+    0.25
+  ],
+  "solver_seeds": [
+    0,
+    1,
+    2
+  ],
+  "iterations": 5000,
+  "beta": 0.5,
+  "cost_parameters": {
+    "fixed_per_bus_trip": 100.0,
+    "variable_per_km": 5.0,
+    "walking_multiplier": 1.0,
+    "max_vehicles": 178
+  },
+  "route_limits": {
+    "distance_km": null,
+    "duration_min": 30.0,
+    "pickup_stops": null
+  },
+  "schools": [
+    "15881",
+    "20259",
+    "20517"
+  ],
+  "school_xy": [
+    [
+      -86.12695016565117,
+      674.1398323438842
+    ],
+    [
+      -104.23060246319241,
+      -471.8575108529376
+    ],
+    [
+      -1359.4185543921976,
+      -54.09703269710107
+    ]
+  ],
+  "projection": {
+    "lon0": -73.98683467090679,
+    "lat0": 40.633917799797445
+  },
+  "input_sha256": "588bf94568fb64f3383c6c5f35678f47087bab86657a13ff0c4ac84aea4e50d3",
+  "prior_sha256": "8ac5dd94bc5229afd4dfc879993bbbf9c7f99e32371819e17e296d715b8360c0",
+  "prior_commit": "064150326f16eabf1cc93f23fb20390347d13365",
+  "prior_archive_sha256": "adf23687a809392d446a3204a95ec7f8fa744111d062b31ce93d852d824a44ff",
+  "population": "original repository 178 addresses, all ordinary, no resampling or spatial rescaling",
+  "walk_definition": "individual L1 home-to-assigned-pickup distance in metres; hard bound, not mean or Euclidean radius",
+  "station_generation": "reuse all 14 original physical layouts and their unchanged walk limits; no new siting",
+  "selector": "minimum audited joint objective from all layouts whose actual maximum walk is <= cap; includes door and tighter-cap layouts",
+  "objective": "100*K+5*D_km+0.5*sum(ride_minutes_including_service+walk_minutes)",
+  "time_definition": "first pickup arrival to final school service completion; driving plus all pickup/drop service; no depot legs",
+  "baseline_inclusion": "prior selected feasible layouts/routes retained; mapped and split-repaired as warm starts; no old distance or count constraint applied",
+  "safety_scope": "distance-only proxy; no sidewalk/crossing/traffic or legal-stop safety verification; caps are scenarios, not safety standards",
+  "optimality": "partition MILP receipts only certify their first-stage candidate problem; continuous-site routing and overall J remain heuristic",
+  "limitations": [
+    "single synthetic-address dataset, no heldouts or universal walking threshold inference",
+    "no real road geometry or actual campus positions",
+    "one LP-optimal-walk location per group, not all positions jointly optimized with routes",
+    "extra search and candidate sharing confound attributing differences solely to constraint removal"
+  ],
+  "versions": {
+    "python": "3.11.15",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "networkx": "3.4.2"
+  },
+  "code_sha256": {
+    "cost_time_solver.py": "eadd2637325d9f892c1304eb52db9497ae43caa6401504df70196bcbafb1d793",
+    "route_feedback.py": "a510054862896d981069da5bc736d967646649c5a6b8ef0bbc33a06f890d7dfa",
+    "walk_radius_feedback_experiment.py": "10df505c8b3fedd357c6567505d85b73b08760568757efa93ba21e920de50c4d",
+    "accessible_grouping.py": "ef00a6e08f66eee288da1a38b08c31e00c7aae19369dc3efb4341feb05621169",
+    "time_only_route_solver.py": "553108cd79b87bc786fdcd6c6ffe5d75c06cc8d4dfd911077cd86839af84b245",
+    "cost_time_experiment.py": "9d5399b4eafe9d7e427290c823933e513640a0ea0fc633384dfd50d7c1e108b7",
+    "two_stage.py": "b944a4538730852f14cbd434a72b661e15a9897e86e9e0505dcf976741a70312",
+    "cluster_threshold_experiment.py": "ad26709d51390aa677d964a581fbbf823acf75ae995df96e179e794b91ea8877"
+  },
+  "source_experiment": "walk_radius_cost5_178_20261207",
+  "source_design_sha256": "705f3545bee76ec2d5405a5311c603127fc88ddd38260e92dc600f2ccbd1972e",
+  "source_commit": "9aa9a71735f311b235b544f9cd8eda327f49997f",
+  "change": "variable_per_km only; no new individual time-loss or fairness constraint",
+  "comparison": "archived vs updated; same-start same-budget legacy-vs-corrected fixed-layout ablation; extra feedback budget disclosed",
+  "changes": [
+    "repair delta excludes fixed-layout walking constant",
+    "screen LP-selected group sites for standalone school service",
+    "post-routing pressure-ranked school/spatial/door splits, with re-siting and rerouting"
+  ],
+  "feedback_rounds": 2,
+  "feedback_top_groups": 2,
+  "feedback_acceptance": "retain parent and all previous candidates; minimize full fixed5 J, not a local pressure score"
+}
